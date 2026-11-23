@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-23T13:15:53.015Z",
+  "updatedAt": "2026-11-23T13:16:01.401Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2799,9 +2799,9 @@
       "completion": "",
       "startedOn": "",
       "finishedOn": "",
-      "status": "backlog",
+      "status": "spiele",
       "playthroughs": "",
-      "priority": 5,
+      "priority": "",
       "avgHours": "",
       "runtime": "",
       "episodes": "",
@@ -2809,7 +2809,7 @@
       "cover": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
       "listIds": [],
       "createdAt": 1795077523228,
-      "updatedAt": 1795077624423
+      "updatedAt": 1795439757900
     }
   ]
 }
