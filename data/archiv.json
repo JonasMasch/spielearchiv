@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:18:00.863Z",
+  "updatedAt": "2026-12-01T13:18:13.501Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -45,6 +45,12 @@
       "name": "2026 Kino",
       "media": "movie",
       "createdAt": 1796131077360
+    },
+    {
+      "id": "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+      "name": "Marvel",
+      "media": "movie",
+      "createdAt": 1796131089999
     }
   ],
   "games": [
