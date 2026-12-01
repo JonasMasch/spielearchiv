@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:24:51.109Z",
+  "updatedAt": "2026-12-01T13:25:31.978Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2961,6 +2961,38 @@
       ],
       "createdAt": 1796131472954,
       "updatedAt": 1796131487607
+    },
+    {
+      "id": "945d1d21-c9ca-424a-bde7-9667ee52a6ee",
+      "media": "movie",
+      "title": "Hoppers",
+      "release": "2026-03-04",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Abenteuer",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 81,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 105,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "listIds": [
+        "bcf366d0-e8c1-44cc-8b90-2f43793072e1",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "createdAt": 1796131510030,
+      "updatedAt": 1796131528169
     }
   ]
 }
