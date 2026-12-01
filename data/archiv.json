@@ -1,6 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:43:04.053Z",
+  "updatedAt": "2026-12-01T15:07:32.921Z",
+  "scales": {
+    "game": "points",
+    "movie": "stars",
+    "tv": "points"
+  },
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
