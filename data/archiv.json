@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:12:16.237Z",
+  "updatedAt": "2026-12-01T15:12:21.061Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3310,6 +3310,39 @@
       "tb": "",
       "createdAt": 1796137861282,
       "updatedAt": 1796137879663
+    },
+    {
+      "id": "fd20e7ca-29ab-4d88-806a-116dfcca8583",
+      "media": "movie",
+      "title": "Guardians of the Galaxy",
+      "release": "2014-07-30",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Abenteuer"
+      ],
+      "score": 90,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 122,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3ba740e4-14ca-4b74-8686-1299efb1efd2"
+      ],
+      "tb": "",
+      "createdAt": 1796137909627,
+      "updatedAt": 1796137937559
     }
   ]
 }
