@@ -108,6 +108,47 @@ function derivedCompletion(g){
 function band(s){ for(var i=0;i<BANDS.length;i++){ if(s>=BANDS[i].min) return BANDS[i]; } return BANDS[BANDS.length-1]; }
 function bandVar(s){ return "var(--band-"+band(s).c+")"; }
 
+/* ============ Wertungsskala ============ */
+/* Gespeichert wird immer die Punktzahl. Sterne sind eine Anzeigeform:
+   86 Punkte zeigt 4,5 Sterne, und wer nichts aendert, hat hinterher
+   wieder 86 — nicht 90. Erst wer in Sternen etwas setzt, schreibt den
+   Punktwert neu, und dann sind 4,5 Sterne genau 90. Halbe Sterne
+   decken je zehn Punkte ab und liegen in deren Mitte. */
+var STAR_STEP = 10;                 /* Punkte je halbem Stern */
+function scaleOf(k){ return scales[k]==="stars" ? "stars" : "points"; }
+function scaleFor(g){ return scaleOf(mediaKey(g)); }
+/* Im Bereich „Alle“ treffen Medien mit verschiedenen Skalen aufeinander
+   — bereichsweite Zahlen bleiben dort in Punkten. */
+function areaScale(){ return filt.media ? scaleOf(filt.media) : "points"; }
+function starsOf(n){
+  var s = Math.round(Number(n)/STAR_STEP)/2;
+  return Math.min(5, Math.max(0.5, s));
+}
+function scoreOfStars(s){ return Math.min(100, Math.max(1, Math.round(Number(s)*2*STAR_STEP))); }
+function deNum(n){ return Number(n).toLocaleString("de-DE"); }
+
+/* Fuenf Sterne als Umriss, darueber dieselben fuenf beschnitten — so
+   trifft auch der halbe Stern genau. */
+function starsNode(v, cls){
+  var w = el("span", "stars" + (cls ? " " + cls : ""));
+  w.appendChild(el("span","stars-b","\u2605\u2605\u2605\u2605\u2605"));
+  var f = el("span","stars-f","\u2605\u2605\u2605\u2605\u2605");
+  f.style.width = (Math.max(0, Math.min(5, Number(v))) / 5 * 100) + "%";
+  w.appendChild(f);
+  w.appendChild(el("span","sr", deNum(v) + " von 5 Sternen"));
+  return w;
+}
+/* ============ Gleichstand ============ */
+/* Bei gleicher Wertung entscheidet sonst der Titel. Wer selbst eine
+   Reihenfolge festlegt, bekommt sie in tb gespeichert; wer nie etwas
+   festlegt, steht hinter den geordneten Eintraegen. */
+function tbOf(g){
+  var n = Number(g && g.tb);
+  return (!g || g.tb===""||g.tb==null||!isFinite(n)) ? 9999 : n;
+}
+var shown = [], shownSort = "score-desc";
+
+
 var PLAT_ORDER = ["PC","PlayStation 5","PlayStation 4","Xbox Series S/X","Xbox One","Nintendo Switch","macOS","Linux","iOS","Android"];
 var PLAT_SHORT = {"PC":"PC","PlayStation 5":"PS5","PlayStation 4":"PS4","Xbox Series S/X":"Xbox Series",
   "Xbox One":"Xbox One","Nintendo Switch":"Switch","macOS":"Mac","Linux":"Linux","iOS":"iOS","Android":"Android"};
@@ -119,6 +160,11 @@ var view = "grid";
 var tab = "archiv";
 var openListId = null;
 var filt = { q:"", media:"", status:"", plat:"", genres:[], list:"", min:1, sort:"score-desc" };
+
+/* Pro Medium: wird die Wertung als Punkte (1-100) oder als Sterne
+   (0,5-5) angezeigt? Die Einstellung liegt im Archiv und gilt damit auf
+   allen Geraeten. */
+var scales = { game:"points", movie:"points", tv:"points" };
 
 var $ = function(s){ return document.querySelector(s); };
 function el(t,c,txt){ var n=document.createElement(t); if(c) n.className=c; if(txt!=null) n.textContent=txt; return n; }
@@ -186,7 +232,13 @@ function decodeB64(b64){
   return new TextDecoder().decode(bytes);
 }
 function payload(){
-  return { version:1, updatedAt:new Date().toISOString(), lists:lists, games:games };
+  return { version:1, updatedAt:new Date().toISOString(), scales:scales, lists:lists, games:games };
+}
+/* Fremde oder fehlende Werte fallen auf Punkte zurueck. */
+function readScales(o){
+  var out = { game:"points", movie:"points", tv:"points" };
+  if(o) MEDIA_ORDER.forEach(function(k){ if(o[k]==="stars") out[k]="stars"; });
+  return out;
 }
 
 async function ghLoad(){
@@ -253,10 +305,10 @@ function paintSave(){
 }
 
 var dirty=false;
-function cacheNow(){ LS.set("sa.cache", {games:games, lists:lists, sha:sha, dirty:dirty, at:Date.now()}); }
+function cacheNow(){ LS.set("sa.cache", {games:games, lists:lists, scales:scales, sha:sha, dirty:dirty, at:Date.now()}); }
 function stashLocal(){
   if(!games.length) return;
-  LS.set("sa.backup", {games:games, lists:lists, at:Date.now()});
+  LS.set("sa.backup", {games:games, lists:lists, scales:scales, at:Date.now()});
 }
 function markDirty(){
   dirty=true;
@@ -650,8 +702,18 @@ function sorter(s){
     if(x==null&&y==null) return byTitle(a,b); if(x==null) return 1; if(y==null) return -1; return x-y || byTitle(a,b); }; }
   function strDesc(f){ return function(a,b){ var x=f(a)||"", y=f(b)||"";
     if(!x&&!y) return byTitle(a,b); if(!x) return 1; if(!y) return -1; return x<y?1:x>y?-1:byTitle(a,b); }; }
+  /* Gleiche Wertung: erst der von Hand gesetzte Platz, dann der Titel. */
+  function byScore(dir){
+    return function(a,b){
+      var x=nz(a.score), y=nz(b.score);
+      if(x==null&&y==null) return byTitle(a,b);
+      if(x==null) return 1; if(y==null) return -1;
+      if(x!==y) return dir>0 ? x-y : y-x;
+      return tbOf(a)-tbOf(b) || byTitle(a,b);
+    };
+  }
   switch(s){
-    case "score-asc":       return numAsc(function(g){ return g.score; });
+    case "score-asc":       return byScore(1);
     case "title-asc":       return byTitle;
     case "hours-desc":      return numDesc(function(g){ return g.hours; });
     case "completion-desc": return numDesc(function(g){ return g.completion; });
@@ -664,8 +726,65 @@ function sorter(s){
     case "priority-desc":   return numDesc(function(g){ return g.priority; });
     case "playthroughs-desc": return numDesc(function(g){ return g.playthroughs; });
     case "added-desc":      return numDesc(function(g){ return g.createdAt; });
-    default:                return numDesc(function(g){ return g.score; });
+    default:                return byScore(-1);
   }
+}
+
+/* Zwei Eintraege mit derselben Wertung tauschen den Platz. Damit das
+   auch unter einem Filter stimmt, bekommt die ganze Gruppe einmal
+   feste Plaetze, bevor getauscht wird. */
+var tieFocus = null;
+function moveTie(g, dir){
+  var i = shown.indexOf(g), j = i + dir;
+  if(i<0 || j<0 || j>=shown.length) return;
+  var other = shown[j], sc = nz(g.score);
+  if(sc==null || nz(other.score)!==sc) return;
+  var byT = function(a,b){ return String(a.title||"").localeCompare(String(b.title||""),"de",{sensitivity:"base"}); };
+  games.filter(function(x){ return nz(x.score)===sc; })
+       .sort(function(a,b){ return tbOf(a)-tbOf(b) || byT(a,b); })
+       .forEach(function(x,k){ x.tb = k+1; });
+  var t = g.tb; g.tb = other.tb; other.tb = t;
+  tieFocus = g.id + ":" + dir;
+  markDirty(); render();
+}
+
+/* Die beiden Pfeile — nur dort, wo nach Wertung sortiert ist und
+   wirklich ein Nachbar dieselbe Wertung hat. */
+function tieNudge(g, vertical){
+  if(shownSort!=="score-desc" && shownSort!=="score-asc") return null;
+  var i = shown.indexOf(g); if(i<0) return null;
+  var sc = nz(g.score); if(sc==null) return null;
+  var up = i>0 && nz(shown[i-1].score)===sc;
+  var dn = i<shown.length-1 && nz(shown[i+1].score)===sc;
+  if(!up && !dn) return null;
+  var box = el("span","tienudge"+(vertical?" tienudge-v":"")), made=[];
+  [[-1,up,"M7 12.5 L11 8 L15 12.5","höher einordnen"],[1,dn,"M7 7.5 L11 12 L15 7.5","tiefer einordnen"]].forEach(function(o){
+    var b = el("span","tiebtn");
+    b.setAttribute("role","button");
+    b.setAttribute("aria-label","Bei gleicher Wertung "+o[3]);
+    b.title = "Bei gleicher Wertung "+o[3];
+    if(!o[1]){ b.setAttribute("aria-disabled","true"); }
+    else { b.tabIndex = 0; }
+    var svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("viewBox","0 0 22 20"); svg.setAttribute("aria-hidden","true");
+    svg.innerHTML='<path d="'+o[2]+'" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>';
+    b.appendChild(svg);
+    var go=function(ev){ ev.preventDefault(); ev.stopPropagation(); if(o[1]) moveTie(g, o[0]); };
+    b.addEventListener("click", go);
+    b.addEventListener("keydown", function(ev){ if(ev.key==="Enter"||ev.key===" ") go(ev); });
+    box.appendChild(b);
+    made.push({dir:o[0], live:o[1], node:b});
+  });
+  /* Nach dem Tausch bleibt die Taste unter dem Finger: dieselbe
+     Richtung, und wenn es dort nicht weitergeht, die andere. */
+  if(tieFocus && tieFocus.indexOf(g.id+":")===0){
+    var want = tieFocus.slice(g.id.length+1);
+    var hit = made.filter(function(m){ return String(m.dir)===want && m.live; })[0]
+           || made.filter(function(m){ return m.live; })[0];
+    tieFocus = null;
+    if(hit) setTimeout(function(){ hit.node.focus(); },0);
+  }
+  return box;
 }
 
 /* ============ Cover ============ */
@@ -726,7 +845,12 @@ function fillStats(s, rows, countLabel){
     d.appendChild(b); return d;
   }
   s.appendChild(tile(countLabel || "Einträge", String(rows.length)));
-  s.appendChild(tile("Ø Wertung", avg==null?"—":(Math.round(avg*10)/10).toLocaleString("de-DE"), avg==null?null:"/ 100"));
+  /* Im gemischten Archiv bleibt das Mittel in Punkten: dort treffen
+     Bereiche mit verschiedenen Skalen aufeinander. */
+  var aSt = areaScale()==="stars";
+  s.appendChild(tile("Ø Wertung",
+    avg==null ? "—" : deNum(Math.round((aSt ? avg/20 : avg)*10)/10),
+    avg==null ? null : (aSt ? "/ 5" : "/ 100")));
   s.appendChild(tile("Stunden", hrs?Math.round(hrs).toLocaleString("de-DE"):"—", hrs?"h gesamt":null));
   s.appendChild(tile("Abgeschlossen", String(done), rows.length?"von "+rows.length:null));
 
@@ -851,7 +975,7 @@ function renderRail(){
     });
     gl.appendChild(b);
   });
-  $("#f-min").value=filt.min; $("#f-min-out").textContent=filt.min;
+  paintMinField();
   if($("#f-q").value!==filt.q) $("#f-q").value=filt.q;
   $("#f-sort").value=filt.sort;
 
@@ -934,10 +1058,10 @@ function cardNode(g, rank){
 
   var sc=nz(g.score);
   var sb=el("div","poster-score");
-  var num=el("b", null, sc==null ? "ohne Wertung" : String(sc));
-  if(sc==null) num.className="none";
-  sb.appendChild(num);
-  if(sc!=null){ sb.appendChild(el("em",null,band(sc).l)); }
+  if(sc==null) sb.appendChild(el("b","none","ohne Wertung"));
+  else if(scaleFor(g)==="stars") sb.appendChild(starsNode(starsOf(sc),"stars-lg"));
+  else sb.appendChild(el("b",null,String(sc)));
+  if(sc!=null) sb.appendChild(el("em",null,band(sc).l));
   art.appendChild(sb);
   a.appendChild(art);
 
@@ -971,13 +1095,25 @@ function cardNode(g, rank){
 }
 
 function renderGrid(rows, sortKey){
+  shown = rows; shownSort = sortKey || filt.sort;
   var wrap=el("div","grid");
-  var ranked = (sortKey || filt.sort)==="score-desc";
-  rows.forEach(function(g,i){ wrap.appendChild(cardNode(g, ranked && nz(g.score)!=null ? i+1 : 0)); });
+  var ranked = shownSort==="score-desc";
+  rows.forEach(function(g,i){
+    var cell=el("div","cell");
+    cell.appendChild(cardNode(g, 0));
+    /* Platzziffer und Pfeile liegen ueber der Karte, nicht in ihr: die
+       Karte ist selbst ein Knopf, und Knoepfe schachtelt man nicht. */
+    var head=el("div","cell-rank");
+    if(ranked && nz(g.score)!=null) head.appendChild(el("span","poster-rank","#"+(i+1)));
+    var nd=tieNudge(g); if(nd) head.appendChild(nd);
+    if(head.childElementCount) cell.appendChild(head);
+    wrap.appendChild(cell);
+  });
   return wrap;
 }
 
-function renderTable(rows){
+function renderTable(rows, sortKey){
+  shown = rows; shownSort = sortKey || filt.sort;
   var w=el("div","tablewrap"), t=el("table"), thead=el("thead"), hr=el("tr");
   ["#","","Titel","Wertung","Zeit","Fortschritt","Zeitraum","Status"].forEach(function(h,i){
     var th=el("th",null,h); if(i===0) th.style.textAlign="right"; hr.appendChild(th);
@@ -986,7 +1122,10 @@ function renderTable(rows){
   var tb=el("tbody");
   rows.forEach(function(g,i){
     var tr=el("tr"); tr.tabIndex=0;
-    tr.appendChild(el("td","t-rank",String(i+1)));
+    var tdr=el("td","t-rank");
+    tdr.appendChild(el("div",null,String(i+1)));
+    var tnd=tieNudge(g,true); if(tnd) tdr.appendChild(tnd);
+    tr.appendChild(tdr);
     var tdc=el("td","t-cover"); tdc.appendChild(coverNode(g,"cv",420)); tr.appendChild(tdc);
 
     var tdt=el("td");
@@ -998,7 +1137,10 @@ function renderTable(rows){
     tr.appendChild(tdt);
 
     var tds=el("td","t-score"), sc=nz(g.score);
-    var n=el("div","t-score-n", sc==null?"—":String(sc));
+    var n=el("div","t-score-n");
+    if(sc==null) n.textContent="—";
+    else if(scaleFor(g)==="stars") n.appendChild(starsNode(starsOf(sc)));
+    else n.textContent=String(sc);
     n.style.color = sc==null ? "var(--ink-3)" : bandVar(sc);
     tds.appendChild(n);
     if(sc!=null){ var m=el("div","meter"), fi=el("i"); fi.style.width=Math.max(1,sc)+"%"; fi.style.background=bandVar(sc); m.appendChild(fi); tds.appendChild(m); }
@@ -1773,11 +1915,59 @@ function renderListDetail(l){
     return wrap;
   }
 
-  wrap.appendChild((l.view||"grid")==="grid" ? renderGrid(rows, l.sort||"score-desc") : renderTable(rows));
+  wrap.appendChild((l.view||"grid")==="grid" ? renderGrid(rows, l.sort||"score-desc") : renderTable(rows, l.sort||"score-desc"));
   return wrap;
 }
 
 /* ============ Render ============ */
+/* Die Schwelle im Filter spricht die Sprache des Bereichs: in Sternen
+   rastet sie auf halbe Sterne, in Punkten auf einzelne Punkte. */
+function paintMinField(){
+  var r=$("#f-min"), out=$("#f-min-out"); if(!r) return;
+  if(areaScale()==="stars"){
+    /* Null heisst: keine Schwelle. Intern bleibt das die 1, damit der
+       Rest der Filterlogik nichts davon wissen muss. */
+    if(filt.min>1) filt.min = Math.max(STAR_STEP, Math.round(filt.min/STAR_STEP)*STAR_STEP);
+    r.min="0"; r.step=String(STAR_STEP);
+    r.value = filt.min>1 ? filt.min : 0;
+    out.textContent = (filt.min>1 ? deNum(starsOf(filt.min)) : "0")+"\u2009\u2605";
+  } else {
+    r.min="1"; r.step="1";
+    r.value = filt.min;
+    out.textContent = String(filt.min);
+  }
+}
+/* Die Skala je Bereich steht unter „Mehr“: sie gehoert zum Archiv,
+   nicht zum Geraet, und gilt darum auf allen Geraeten gleich. */
+function renderScales(){
+  var box=$("#scalelist"); if(!box) return;
+  box.innerHTML="";
+  MEDIA_ORDER.forEach(function(k){
+    var row=el("div","scaleitem"), nm=el("div","scaleitem-n");
+    var ic=mediaIcon(k,"sub-icon"); if(ic) nm.appendChild(ic);
+    nm.appendChild(el("span",null,MEDIA[k].many));
+    row.appendChild(nm);
+    var seg=el("div","seg");
+    seg.setAttribute("role","group");
+    seg.setAttribute("aria-label","Wertungsskala für "+MEDIA[k].many);
+    [["points","1–100"],["stars","Sterne"]].forEach(function(oo){
+      var b=el("button",null,oo[1]); b.type="button";
+      b.setAttribute("aria-pressed", String(scaleOf(k)===oo[0]));
+      b.addEventListener("click",function(){ setScale(k,oo[0]); });
+      seg.appendChild(b);
+    });
+    row.appendChild(seg);
+    box.appendChild(row);
+  });
+}
+function setScale(k,v){
+  if(!MEDIA[k]) return;
+  v = v==="stars" ? "stars" : "points";
+  if(scales[k]===v) return;
+  scales[k]=v;
+  markDirty(); render();
+}
+
 function render(){
   renderStats();
   renderRail();
@@ -1793,6 +1983,7 @@ function render(){
   renderListsPage();
   renderAddPage();
   renderTips();
+  renderScales();
 }
 function resetFilters(){
   filt.q=""; filt.status=""; filt.plat=""; filt.genres=[]; filt.list=""; filt.min=1;
@@ -1836,9 +2027,12 @@ function openDetail(id){
 
   var sc=nz(g.score);
   var sr=el("div","detail-score");
-  var num=el("b", null, sc==null ? "noch nicht bewertet" : String(sc));
-  if(sc==null) num.className="none"; else num.style.color=bandVar(sc);
-  sr.appendChild(num);
+  if(sc==null) sr.appendChild(el("b","none","noch nicht bewertet"));
+  else if(scaleFor(g)==="stars"){
+    var dst=starsNode(starsOf(sc),"stars-lg"); dst.style.color=bandVar(sc); sr.appendChild(dst);
+  } else {
+    var num=el("b", null, String(sc)); num.style.color=bandVar(sc); sr.appendChild(num);
+  }
   if(sc!=null){
     var bd=el("em",null,band(sc).l); bd.style.color=bandVar(sc); sr.appendChild(bd);
   }
@@ -2118,11 +2312,41 @@ function paintEditor(isEdit){
   var sv=el("div","sv"); sfL.appendChild(sv);
   var bandOut=el("div","band"); sfL.appendChild(bandOut);
   sfTop.appendChild(sfL);
+  var inStars = scaleOf(MK)==="stars";
   var sNum=el("input","inp"); sNum.type="number"; sNum.min="1"; sNum.max="100"; sNum.step="1"; sNum.placeholder="—";
   sNum.setAttribute("aria-label","Wertung von 1 bis 100");
-  sfTop.appendChild(sNum); sf.appendChild(sfTop);
+  if(!inStars) sfTop.appendChild(sNum);
+  sf.appendChild(sfTop);
   var sRange=el("input","slider"); sRange.type="range"; sRange.min="0"; sRange.max="100"; sRange.step="1";
-  sRange.setAttribute("aria-label","Wertung schieben"); sf.appendChild(sRange);
+  sRange.setAttribute("aria-label","Wertung schieben");
+  /* In Sternen wird in halben Schritten geklickt. Der Punktwert steht
+     klein daneben, damit sichtbar bleibt, was gespeichert ist. */
+  var strip=el("div","starpick"), stripIn=el("span","starpick-in"), preview=null;
+  strip.appendChild(stripIn);
+  strip.tabIndex=0;
+  strip.setAttribute("role","slider");
+  strip.setAttribute("aria-label","Wertung in Sternen");
+  strip.setAttribute("aria-valuemin","0.5");
+  strip.setAttribute("aria-valuemax","5");
+  function starAt(ev){
+    var n=stripIn.firstChild; if(!n) return null;
+    var r=n.getBoundingClientRect(); if(!r.width) return null;
+    var v=Math.ceil((ev.clientX-r.left)/r.width*10)/2;
+    return Math.min(5, Math.max(0.5, v));
+  }
+  strip.addEventListener("click",function(ev){ var v=starAt(ev); if(v!=null) setScore(scoreOfStars(v)); });
+  strip.addEventListener("mousemove",function(ev){ var v=starAt(ev); if(v!==preview){ preview=v; paintScore(); } });
+  strip.addEventListener("mouseleave",function(){ if(preview!=null){ preview=null; paintScore(); } });
+  strip.addEventListener("keydown",function(ev){
+    var cur=nz(draft.score)==null ? 0 : starsOf(draft.score), v=null;
+    if(ev.key==="ArrowLeft"||ev.key==="ArrowDown") v=Math.max(0.5, (cur||0.5)-0.5);
+    else if(ev.key==="ArrowRight"||ev.key==="ArrowUp") v=Math.min(5, (cur||0)+0.5);
+    else if(ev.key==="Home") v=0.5;
+    else if(ev.key==="End") v=5;
+    else return;
+    ev.preventDefault(); setScore(scoreOfStars(v));
+  });
+  sf.appendChild(inStars ? strip : sRange);
   var sMeter=el("div","meter"); sMeter.style.marginTop="9px";
   var sFill=el("i"); sMeter.appendChild(sFill); sf.appendChild(sMeter);
   var sClear=el("button","btn btn-quiet btn-sm","ohne Wertung"); sClear.type="button"; sClear.style.marginTop="9px";
@@ -2130,13 +2354,24 @@ function paintEditor(isEdit){
 
   function paintScore(){
     var v=nz(draft.score);
+    if(inStars){
+      var shownV = preview!=null ? preview : (v==null ? 0 : starsOf(v));
+      stripIn.innerHTML="";
+      var sn=starsNode(shownV,"stars-xl");
+      sn.style.color = v==null && preview==null ? "var(--ink-3)" : bandVar(preview!=null ? scoreOfStars(preview) : v);
+      stripIn.appendChild(sn);
+      strip.setAttribute("aria-valuenow", String(v==null ? 0 : starsOf(v)));
+      strip.setAttribute("aria-valuetext", v==null ? "ohne Wertung" : deNum(starsOf(v))+" von 5 Sternen");
+    }
     if(v==null){
       sv.textContent="—"; sv.style.color="var(--ink-3)";
       bandOut.textContent="noch nicht bewertet"; bandOut.style.color="var(--ink-3)";
       sNum.value=""; sRange.value=0; sFill.style.width="0%";
     } else {
-      sv.textContent=String(v); sv.style.color=bandVar(v);
-      bandOut.textContent=band(v).l; bandOut.style.color=bandVar(v);
+      sv.textContent = inStars ? deNum(starsOf(v))+" von 5" : String(v);
+      sv.style.color=bandVar(v);
+      bandOut.textContent = band(v).l + (inStars ? "  ·  "+v+" von 100" : "");
+      bandOut.style.color=bandVar(v);
       if(document.activeElement!==sNum) sNum.value=String(v);
       sRange.value=v; sFill.style.width=Math.max(1,v)+"%"; sFill.style.background=bandVar(v);
     }
@@ -2507,6 +2742,9 @@ function commit(errBox, isEdit){
     listIds: (draft.listIds||[]).filter(function(id){
       var l=listById(id); return l ? listMedia(l)===mk : false;
     }),
+    /* Der von Hand gesetzte Platz bei Gleichstand gehoert zum Eintrag
+       und darf eine Bearbeitung ueberleben. */
+    tb: nz(draft.tb)==null ? "" : Number(draft.tb),
     createdAt: draft.createdAt||Date.now()
   };
   ["score","hours","completion"].forEach(function(k){ if(g[k]!=="" && !isFinite(g[k])) g[k]=""; });
@@ -2847,6 +3085,7 @@ function doImport(file){
     try{ data=JSON.parse(fr.result); }catch(e){ toast("Die Datei ist kein gültiges JSON."); return; }
     var inGames = Array.isArray(data) ? data : (data.games||[]);
     var inLists = (data && data.lists) || [];
+    if(data && data.scales){ scales = readScales(data.scales); }
     if(!Array.isArray(inGames) || !inGames.length){ toast("Keine Spiele in der Datei gefunden."); return; }
     if(!confirm(inGames.length+" Eintrag/Einträge importieren? Einträge mit gleicher ID werden überschrieben.")) return;
 
@@ -2858,6 +3097,9 @@ function doImport(file){
     inGames.forEach(function(s){
       if(!s || !s.title) return;
       var g={ id:s.id||uid(), title:String(s.title), release:s.release||"", platform:s.platform||"",
+        media:(MEDIA[s.media]?s.media:"game"), runtime:s.runtime==null?"":s.runtime,
+        episodes:s.episodes==null?"":s.episodes, episodesSeen:s.episodesSeen==null?"":s.episodesSeen,
+        tb:s.tb==null?"":s.tb,
         genres:Array.isArray(s.genres)?s.genres:[], score:s.score==null?"":s.score, hours:s.hours==null?"":s.hours,
         completion:s.completion==null?"":s.completion, startedOn:s.startedOn||"", finishedOn:s.finishedOn||"",
         status:s.status||"backlog", cover:s.cover||"", avgHours:s.avgHours==null?"":s.avgHours,
@@ -2946,7 +3188,9 @@ $("#f-plat").addEventListener("change",function(ev){ filt.plat=ev.target.value; 
 $("#f-list").addEventListener("change",function(ev){ filt.list=ev.target.value; render(); });
 $("#f-sort").addEventListener("change",function(ev){ filt.sort=ev.target.value; render(); });
 $("#f-min").addEventListener("input",function(ev){
-  filt.min=Number(ev.target.value); $("#f-min-out").textContent=filt.min;
+  var v=Number(ev.target.value);
+  filt.min = v<=0 ? 1 : v;
+  paintMinField();
   clearTimeout(qt); qt=setTimeout(render,90);
 });
 $("#viewseg").addEventListener("click",function(ev){
@@ -3041,7 +3285,7 @@ setTab("archiv");
 
   var cache=LS.get("sa.cache",null);
   if(cache && Array.isArray(cache.games)){
-    games=cache.games; lists=cache.lists||[]; sha=cache.sha||null;
+    games=cache.games; lists=cache.lists||[]; scales=readScales(cache.scales); sha=cache.sha||null;
     dirty = cache.dirty===true;
   }
   render(); paintSave();
@@ -3063,14 +3307,14 @@ setTab("archiv");
         {label:"Diesen Browser hochladen", onClick:function(){ notice(null); markDirty(); saveNow(); }},
         {label:"Stand aus dem Repo", onClick:function(){
           stashLocal();
-          games=remoteGames; lists=remoteLists; dirty=false;
+          games=remoteGames; lists=remoteLists; scales=readScales(got.data.scales); dirty=false;
           cacheNow(); notice(null); render(); paintSave();
         }}
       ]);
       render(); paintSave();
       return;
     }
-    games=remoteGames; lists=remoteLists; sha=got.sha; dirty=false;
+    games=remoteGames; lists=remoteLists; scales=readScales(got.data.scales); sha=got.sha; dirty=false;
     cacheNow();
     render(); paintSave();
   }).catch(function(e){

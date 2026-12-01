@@ -250,6 +250,49 @@ textarea.inp{resize:vertical;min-height:76px;line-height:1.55}
   position:sticky;top:0;z-index:20;background:var(--paper);padding:9px 0 10px}
 .count{font-family:var(--body);font-size:12px;color:var(--ink-3);margin-right:auto}
 .count b{color:var(--ink);font-weight:600}
+/* ============ Sterne ============ */
+/* Fuenf Umrisse, darueber dieselben fuenf beschnitten. Dadurch sitzt
+   auch der halbe Stern exakt, ohne eigenes Zeichen. */
+.stars{position:relative;display:inline-block;white-space:nowrap;line-height:1;
+  letter-spacing:.07em;font-family:var(--body);font-weight:400}
+.stars-b{opacity:.3}
+.stars-f{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap}
+.stars-lg{font-size:25px}
+.stars-xl{font-size:33px}
+.poster-score .stars{text-shadow:0 2px 10px rgba(0,0,0,.6)}
+
+/* ============ Platz bei Gleichstand ============ */
+.cell{position:relative;display:flex}
+.cell > .poster{flex:1;min-width:0}
+.cell-rank{position:absolute;left:10px;top:10px;z-index:3;display:flex;align-items:center;gap:5px}
+.cell-rank .poster-rank{position:static;left:auto;top:auto}
+.tienudge{display:inline-flex;gap:3px;opacity:.55;transition:opacity .15s ease}
+.tienudge-v{flex-direction:column;gap:1px;margin-top:2px;align-items:flex-end}
+.cell:hover .tienudge,.tienudge:hover,tr:hover .tienudge,.tienudge:focus-within{opacity:1}
+@media (hover:none){ .tienudge{opacity:1} }
+.tiebtn{display:grid;place-items:center;width:28px;height:28px;border-radius:100px;cursor:pointer;
+  background:rgba(255,255,255,.92);color:#20201C;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.tiebtn svg{width:18px;height:16px}
+.tiebtn[aria-disabled="true"]{opacity:.35;cursor:default}
+.tiebtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.t-rank .tiebtn{background:var(--surface-2);color:var(--ink-2);box-shadow:none;border:1px solid var(--line)}
+.t-rank{width:auto}
+
+/* ============ Sterne setzen ============ */
+.starpick{display:inline-block;padding:6px 2px;min-height:44px;cursor:pointer;border-radius:var(--r-s)}
+.starpick:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.starpick-in{display:inline-block}
+
+/* ============ Wertungsskala je Bereich ============ */
+.scalerow{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:14px 16px;box-shadow:var(--shadow-1);margin-bottom:14px}
+.scalerow b{display:block;font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:-.015em}
+.scalerow > div > span{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.45}
+.scaleitem{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding-top:11px;margin-top:11px;border-top:1px solid var(--line)}
+.scaleitem-n{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:500}
+.scalerow .seg{background:var(--surface-2);box-shadow:none}
+
 .themerow{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);
   padding:14px 16px;box-shadow:var(--shadow-1);margin-bottom:14px}
@@ -712,6 +755,7 @@ tbody tr:last-child td{border-bottom:none}
   .poster-body{padding:9px 10px 11px;gap:7px}
   .poster-title{font-size:13.5px}
   .poster-score b{font-size:25px}
+  .poster-score .stars-lg{font-size:20px}
   .stat-v{font-size:22px}
   .row2{grid-template-columns:1fr}
 }

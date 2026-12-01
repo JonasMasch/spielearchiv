@@ -82,6 +82,20 @@ Bildschirmen klebt die Reiterleiste beim Scrollen oben fest.
 
 Jede Liste merkt sich ihre eigene Reihenfolge und Ansicht (`sort` und `view` am Listeneintrag).
 
+Unter **Mehr** steht die **Wertungsskala**, getrennt für Spiele, Filme und Serien: entweder Punkte
+von 1 bis 100 oder Sterne von ½ bis 5. Gespeichert wird immer die Punktzahl, Sterne sind nur eine
+Anzeigeform. Ein halber Stern deckt zehn Punkte ab und liegt in deren Mitte: 86 Punkte zeigen 4,5
+Sterne, und wer nichts ändert, hat hinterher wieder 86 — nicht 90. Erst wer **in Sternen etwas
+setzt**, schreibt den Punktwert neu, und dann sind 4,5 Sterne genau 90. Im Editor steht die
+Punktzahl deshalb klein neben dem Wertungsband. Die Einstellung liegt im Archiv und gilt damit auf
+allen Geräten; der Bereich **Alle** rechnet bereichsweite Zahlen weiter in Punkten, weil dort
+Medien mit verschiedenen Skalen aufeinandertreffen.
+
+Haben mehrere Einträge **dieselbe Wertung**, entscheidet sonst der Titel. Wer nach Wertung sortiert,
+findet an solchen Einträgen zwei Pfeile neben der Platzziffer und kann die Reihenfolge selbst
+festlegen; sie steht als `tb` am Eintrag und bleibt auch unter einem Filter und nach dem Bearbeiten
+erhalten. Einträge ohne eigene Festlegung stehen hinter den geordneten.
+
 Unter **Mehr** steht das Erscheinungsbild: **Automatisch · Hell · Dunkel**. *Automatisch* folgt dem
 Betriebssystem, die beiden anderen setzen sich darüber hinweg. Die Wahl liegt im `localStorage`
 dieses Geräts (`sa.theme`), gilt also pro Gerät und nicht im Archiv. Gespeichert wird nur die
@@ -100,6 +114,7 @@ Wertung — und holt für jedes Spiel die Daten aus der Datenbank. Das gilt nur 
 {
   "version": 1,
   "updatedAt": "2026-09-07T12:00:00.000Z",
+  "scales": { "game": "points", "movie": "stars", "tv": "stars" },
   "lists": [{ "id": "…", "name": "Top 10 2025", "createdAt": 0 }],
   "games": [{
     "id": "…",
@@ -119,6 +134,7 @@ Wertung — und holt für jedes Spiel die Daten aus der Datenbank. Das gilt nur 
     "status": "gespielt",
     "cover": "https://media.rawg.io/…",
     "listIds": ["…"],
+    "tb": 2,
     "createdAt": 0
   }, {
     "id": "…",
