@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:39:20.224Z",
+  "updatedAt": "2026-12-01T13:39:48.040Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -3025,6 +3025,38 @@
       ],
       "createdAt": 1796132341650,
       "updatedAt": 1796132356723
+    },
+    {
+      "id": "3149a549-e30c-4532-ad4b-524adf3e1730",
+      "media": "movie",
+      "title": "Minions & Monster",
+      "release": "2026-06-24",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 50,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 89,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+      "listIds": [
+        "bcf366d0-e8c1-44cc-8b90-2f43793072e1",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "createdAt": 1796132365709,
+      "updatedAt": 1796132384539
     }
   ]
 }
