@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:18:13.501Z",
+  "updatedAt": "2026-12-01T13:18:22.585Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -51,6 +51,12 @@
       "name": "Marvel",
       "media": "movie",
       "createdAt": 1796131089999
+    },
+    {
+      "id": "340aae73-93ea-4740-858d-744a1ed1e46e",
+      "name": "2026",
+      "media": "movie",
+      "createdAt": 1796131099081
     }
   ],
   "games": [
