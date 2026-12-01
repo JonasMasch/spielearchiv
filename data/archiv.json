@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:18:22.585Z",
+  "updatedAt": "2026-12-01T13:18:56.389Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -57,6 +57,12 @@
       "name": "2026",
       "media": "movie",
       "createdAt": 1796131099081
+    },
+    {
+      "id": "d0a75c8e-06ac-48ee-957c-e859cebbf9d9",
+      "name": "Marvel Phase 6",
+      "media": "movie",
+      "createdAt": 1796131130223
     }
   ],
   "games": [
@@ -2828,6 +2834,39 @@
       "listIds": [],
       "createdAt": 1795077523228,
       "updatedAt": 1795439757900
+    },
+    {
+      "id": "364d5d7c-0457-40fd-a37d-213963017ce0",
+      "media": "movie",
+      "title": "Spider-Man: Brand New Day",
+      "release": "2026-07-29",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Abenteuer"
+      ],
+      "score": 93,
+      "hours": 2.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 150,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "listIds": [
+        "bcf366d0-e8c1-44cc-8b90-2f43793072e1",
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "d0a75c8e-06ac-48ee-957c-e859cebbf9d9"
+      ],
+      "createdAt": 1796131032298,
+      "updatedAt": 1796131132889
     }
   ]
 }
