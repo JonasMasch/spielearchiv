@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:13:28.792Z",
+  "updatedAt": "2026-12-01T15:13:51.788Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3442,6 +3442,39 @@
       "tb": "",
       "createdAt": 1796137994298,
       "updatedAt": 1796138005290
+    },
+    {
+      "id": "906ea5fa-d4d0-4b53-8b24-6fe207c2b70d",
+      "media": "movie",
+      "title": "Thor - The Dark Kingdom",
+      "release": "2013-10-30",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Fantasy"
+      ],
+      "score": 50,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 112,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3ba740e4-14ca-4b74-8686-1299efb1efd2"
+      ],
+      "tb": "",
+      "createdAt": 1796138013972,
+      "updatedAt": 1796138028286
     }
   ]
 }
