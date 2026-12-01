@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:07:32.921Z",
+  "updatedAt": "2026-12-01T15:08:43.881Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -74,6 +74,12 @@
       "name": "Disney Pixar",
       "media": "movie",
       "createdAt": 1796132578344
+    },
+    {
+      "id": "b507e93b-53dc-49de-952e-814e0dc19791",
+      "name": "Marvel Phase 1",
+      "media": "movie",
+      "createdAt": 1796137717699
     }
   ],
   "games": [
@@ -3101,6 +3107,39 @@
       ],
       "createdAt": 1796132410153,
       "updatedAt": 1796132547529
+    },
+    {
+      "id": "5b508070-897b-4362-9fbd-4cafd68a63b0",
+      "media": "movie",
+      "title": "Iron Man",
+      "release": "2008-04-30",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 125,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "b507e93b-53dc-49de-952e-814e0dc19791"
+      ],
+      "tb": "",
+      "createdAt": 1796137665935,
+      "updatedAt": 1796137720377
     }
   ]
 }
