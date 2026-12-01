@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:18:56.389Z",
+  "updatedAt": "2026-12-01T13:19:17.036Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2846,7 +2846,7 @@
         "Action",
         "Abenteuer"
       ],
-      "score": 93,
+      "score": 95,
       "hours": 2.5,
       "completion": "",
       "startedOn": "",
@@ -2866,7 +2866,7 @@
         "d0a75c8e-06ac-48ee-957c-e859cebbf9d9"
       ],
       "createdAt": 1796131032298,
-      "updatedAt": 1796131132889
+      "updatedAt": 1796131153535
     }
   ]
 }
