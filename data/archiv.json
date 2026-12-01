@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:09:44.673Z",
+  "updatedAt": "2026-12-01T15:10:30.574Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3206,6 +3206,39 @@
       "tb": "",
       "createdAt": 1796137766698,
       "updatedAt": 1796137781170
+    },
+    {
+      "id": "d48e6874-d869-4d4c-8156-e1175ce60cfd",
+      "media": "movie",
+      "title": "Captain America: The First Avenger",
+      "release": "2011-07-22",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 124,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "b507e93b-53dc-49de-952e-814e0dc19791"
+      ],
+      "tb": "",
+      "createdAt": 1796137796478,
+      "updatedAt": 1796137827071
     }
   ]
 }
