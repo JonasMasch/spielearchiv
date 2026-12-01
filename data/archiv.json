@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:10:30.574Z",
+  "updatedAt": "2026-12-01T15:10:52.088Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3239,6 +3239,39 @@
       "tb": "",
       "createdAt": 1796137796478,
       "updatedAt": 1796137827071
+    },
+    {
+      "id": "5a3f9bb0-15ae-46d4-aafd-f99187dc1a20",
+      "media": "movie",
+      "title": "Thor",
+      "release": "2011-04-27",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Fantasy",
+        "Action"
+      ],
+      "score": 60,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 115,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "b507e93b-53dc-49de-952e-814e0dc19791"
+      ],
+      "tb": "",
+      "createdAt": 1796137834760,
+      "updatedAt": 1796137848586
     }
   ]
 }
