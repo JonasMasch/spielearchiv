@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:20:54.852Z",
+  "updatedAt": "2026-12-01T13:22:35.349Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2847,12 +2847,12 @@
         "Abenteuer"
       ],
       "score": 95,
-      "hours": 2.5,
+      "hours": 7.5,
       "completion": "",
       "startedOn": "",
       "finishedOn": "",
       "status": "gespielt",
-      "playthroughs": "",
+      "playthroughs": 3,
       "priority": "",
       "avgHours": "",
       "runtime": 150,
@@ -2866,7 +2866,7 @@
         "d0a75c8e-06ac-48ee-957c-e859cebbf9d9"
       ],
       "createdAt": 1796131032298,
-      "updatedAt": 1796131153535
+      "updatedAt": 1796131351846
     },
     {
       "id": "0c1cdbac-1c2f-4237-91f5-9013e003cc8e",
