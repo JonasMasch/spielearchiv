@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:22:45.152Z",
+  "updatedAt": "2026-12-01T13:23:34.902Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2898,6 +2898,37 @@
       ],
       "createdAt": 1796131178565,
       "updatedAt": 1796131361651
+    },
+    {
+      "id": "9b1dab9f-2695-46fe-830e-f6d13ab2fefb",
+      "media": "movie",
+      "title": "Die Odyssee",
+      "release": "2026-07-15",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Fantasy"
+      ],
+      "score": 84,
+      "hours": 2.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": 1,
+      "priority": "",
+      "avgHours": "",
+      "runtime": 172,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "listIds": [
+        "bcf366d0-e8c1-44cc-8b90-2f43793072e1",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "createdAt": 1796131393107,
+      "updatedAt": 1796131411399
     }
   ]
 }
