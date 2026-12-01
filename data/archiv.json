@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:13:05.689Z",
+  "updatedAt": "2026-12-01T15:13:28.792Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3409,6 +3409,39 @@
       "tb": "",
       "createdAt": 1796137969021,
       "updatedAt": 1796137982188
+    },
+    {
+      "id": "7ee331a7-bb3f-4dcd-b44b-4e0c74c199f1",
+      "media": "movie",
+      "title": "Ant-Man",
+      "release": "2015-07-14",
+      "platform": "Disney Plus",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 60,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 117,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3ba740e4-14ca-4b74-8686-1299efb1efd2"
+      ],
+      "tb": "",
+      "createdAt": 1796137994298,
+      "updatedAt": 1796138005290
     }
   ]
 }
