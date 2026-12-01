@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:19:17.036Z",
+  "updatedAt": "2026-12-01T13:20:08.459Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2867,6 +2867,37 @@
       ],
       "createdAt": 1796131032298,
       "updatedAt": 1796131153535
+    },
+    {
+      "id": "0c1cdbac-1c2f-4237-91f5-9013e003cc8e",
+      "media": "movie",
+      "title": "Wildwood",
+      "release": "2026-10-22",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Abenteuer",
+        "Fantasy"
+      ],
+      "score": 84,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 131,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "listIds": [
+        "bcf366d0-e8c1-44cc-8b90-2f43793072e1",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "createdAt": 1796131178565,
+      "updatedAt": 1796131204957
     }
   ]
 }
