@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:42:07.686Z",
+  "updatedAt": "2026-12-01T13:42:14.389Z",
   "lists": [
     {
       "id": "47723e02-2705-4789-83da-8d99c53847cf",
@@ -2879,7 +2879,7 @@
         "Abenteuer",
         "Fantasy"
       ],
-      "score": 84,
+      "score": 87,
       "hours": 4.4,
       "completion": "",
       "startedOn": "",
@@ -2897,7 +2897,7 @@
         "340aae73-93ea-4740-858d-744a1ed1e46e"
       ],
       "createdAt": 1796131178565,
-      "updatedAt": 1796131361651
+      "updatedAt": 1796132530886
     },
     {
       "id": "9b1dab9f-2695-46fe-830e-f6d13ab2fefb",
