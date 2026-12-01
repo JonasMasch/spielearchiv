@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:10:52.088Z",
+  "updatedAt": "2026-12-01T15:11:23.166Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3272,6 +3272,38 @@
       "tb": "",
       "createdAt": 1796137834760,
       "updatedAt": 1796137848586
+    },
+    {
+      "id": "62b256a0-e06b-4fb4-b4fe-132c60ad4b93",
+      "media": "movie",
+      "title": "Der unglaubliche Hulk",
+      "release": "2008-06-12",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Abenteuer"
+      ],
+      "score": 40,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 112,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "b507e93b-53dc-49de-952e-814e0dc19791"
+      ],
+      "tb": "",
+      "createdAt": 1796137861282,
+      "updatedAt": 1796137879663
     }
   ]
 }
