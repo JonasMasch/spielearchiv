@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:47:50.565Z",
+  "updatedAt": "2026-12-03T13:48:18.207Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3716,6 +3716,39 @@
       "tb": "",
       "createdAt": 1796305657053,
       "updatedAt": 1796305667063
+    },
+    {
+      "id": "22ed1dbb-d557-4eab-801b-af0163020e11",
+      "media": "movie",
+      "title": "Black Panther",
+      "release": "2018-02-13",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 90,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 134,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305681981,
+      "updatedAt": 1796305694705
     }
   ]
 }
