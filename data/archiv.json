@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:50:04.190Z",
+  "updatedAt": "2026-12-03T14:50:41.671Z",
   "scales": {
     "game": "points",
-    "movie": "stars",
+    "movie": "points",
     "tv": "points"
   },
   "lists": [
