@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:55:21.076Z",
+  "updatedAt": "2026-12-03T14:55:27.376Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -3459,7 +3459,7 @@
         "Abenteuer",
         "Action"
       ],
-      "score": 60,
+      "score": 63,
       "hours": 2,
       "completion": "",
       "startedOn": "",
@@ -3479,7 +3479,7 @@
       ],
       "tb": 3,
       "createdAt": 1796137994298,
-      "updatedAt": 1796138005290
+      "updatedAt": 1796309723353
     },
     {
       "id": "906ea5fa-d4d0-4b53-8b24-6fe207c2b70d",
