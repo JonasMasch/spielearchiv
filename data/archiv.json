@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:01:16.171Z",
+  "updatedAt": "2026-12-03T14:40:18.338Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4323,6 +4323,39 @@
       "tb": "",
       "createdAt": 1796306455607,
       "updatedAt": 1796306472669
+    },
+    {
+      "id": "d56e090b-0599-4818-998d-56231a774100",
+      "media": "movie",
+      "title": "The Fantastic 4: First Steps",
+      "release": "2025-07-23",
+      "platform": "Disney Plus",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 70,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 114,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "d0a75c8e-06ac-48ee-957c-e859cebbf9d9"
+      ],
+      "tb": "",
+      "createdAt": 1796308772113,
+      "updatedAt": 1796308814835
     }
   ]
 }
