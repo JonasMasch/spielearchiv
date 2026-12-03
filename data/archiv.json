@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:54:44.794Z",
+  "updatedAt": "2026-12-03T13:55:00.946Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4125,6 +4125,39 @@
       "tb": "",
       "createdAt": 1796306024108,
       "updatedAt": 1796306041168
+    },
+    {
+      "id": "69c3929f-8769-4b16-92f8-e9c6911a5a51",
+      "media": "movie",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "release": "2023-02-15",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 60,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 125,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "661c623c-816f-48c5-b66b-7d2c328065b3"
+      ],
+      "tb": "",
+      "createdAt": 1796306064300,
+      "updatedAt": 1796306097443
     }
   ]
 }
