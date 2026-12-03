@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:48:40.172Z",
+  "updatedAt": "2026-12-03T13:49:03.062Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3782,6 +3782,39 @@
       "tb": "",
       "createdAt": 1796305703341,
       "updatedAt": 1796305716670
+    },
+    {
+      "id": "eb8189a8-3f0a-473e-9206-a62db723f134",
+      "media": "movie",
+      "title": "The First Avenger: Civil War",
+      "release": "2016-04-27",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 90,
+      "hours": 2.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 147,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305726018,
+      "updatedAt": 1796305739560
     }
   ]
 }
