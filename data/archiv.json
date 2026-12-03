@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:56:03.437Z",
+  "updatedAt": "2026-12-03T14:00:43.571Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4257,6 +4257,39 @@
       "tb": "",
       "createdAt": 1796306149396,
       "updatedAt": 1796306159934
+    },
+    {
+      "id": "f888d9ee-1aa6-4cde-8683-21be1aa48370",
+      "media": "movie",
+      "title": "Thunderbolts*",
+      "release": "2025-04-30",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 126,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "661c623c-816f-48c5-b66b-7d2c328065b3"
+      ],
+      "tb": "",
+      "createdAt": 1796306170923,
+      "updatedAt": 1796306440068
     }
   ]
 }
