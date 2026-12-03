@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:53:15.320Z",
+  "updatedAt": "2026-12-03T13:53:39.195Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4053,6 +4053,39 @@
       "tb": "",
       "createdAt": 1796305976920,
       "updatedAt": 1796305991818
+    },
+    {
+      "id": "8bdd9d0c-aadb-473a-b4f6-e46241bf5828",
+      "media": "movie",
+      "title": "Shang-Chi and the Legend of the Ten Rings",
+      "release": "2021-09-01",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Fantasy"
+      ],
+      "score": 90,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 132,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "e2159993-4ef1-4acc-864e-e119872e0381"
+      ],
+      "tb": "",
+      "createdAt": 1796306001420,
+      "updatedAt": 1796306015692
     }
   ]
 }
