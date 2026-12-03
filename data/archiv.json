@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:52:18.217Z",
+  "updatedAt": "2026-12-03T13:52:50.911Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3987,6 +3987,39 @@
       "tb": "",
       "createdAt": 1796305926622,
       "updatedAt": 1796305934715
+    },
+    {
+      "id": "75b78e8f-6feb-40a3-8772-0a2d3f0408f7",
+      "media": "movie",
+      "title": "Doctor Strange in the Multiverse of Madness",
+      "release": "2022-05-04",
+      "platform": "Disney Plus",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 126,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
+      "listIds": [
+        "e2159993-4ef1-4acc-864e-e119872e0381",
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796305945893,
+      "updatedAt": 1796305967409
     }
   ]
 }
