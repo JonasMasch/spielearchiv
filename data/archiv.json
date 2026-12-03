@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:51:59.439Z",
+  "updatedAt": "2026-12-03T13:52:18.217Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3954,6 +3954,39 @@
       "tb": "",
       "createdAt": 1796305904196,
       "updatedAt": 1796305915938
+    },
+    {
+      "id": "92b9a49b-86c2-485a-a691-e8452c2bb0fd",
+      "media": "movie",
+      "title": "Eternals",
+      "release": "2021-11-03",
+      "platform": "Disney Plus",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Abenteuer"
+      ],
+      "score": 60,
+      "hours": 2.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 149,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "e2159993-4ef1-4acc-864e-e119872e0381"
+      ],
+      "tb": "",
+      "createdAt": 1796305926622,
+      "updatedAt": 1796305934715
     }
   ]
 }
