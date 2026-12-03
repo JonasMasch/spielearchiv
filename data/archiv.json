@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:49:20.685Z",
+  "updatedAt": "2026-12-03T13:49:48.229Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3849,6 +3849,39 @@
       "tb": "",
       "createdAt": 1796305746636,
       "updatedAt": 1796305757183
+    },
+    {
+      "id": "6c7bcfc9-22c3-4cda-b41a-667245ed665e",
+      "media": "movie",
+      "title": "Avengers: Infinity War",
+      "release": "2018-04-25",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 100,
+      "hours": 2.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 150,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305767169,
+      "updatedAt": 1796305784727
     }
   ]
 }
