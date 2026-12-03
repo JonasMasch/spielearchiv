@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:48:18.207Z",
+  "updatedAt": "2026-12-03T13:48:40.172Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3749,6 +3749,39 @@
       "tb": "",
       "createdAt": 1796305681981,
       "updatedAt": 1796305694705
+    },
+    {
+      "id": "eab48396-ed62-4e1e-b837-a4746dc04bfa",
+      "media": "movie",
+      "title": "Avengers: Endgame",
+      "release": "2019-04-24",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Science Fiction",
+        "Action"
+      ],
+      "score": 90,
+      "hours": 3,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 181,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305703341,
+      "updatedAt": 1796305716670
     }
   ]
 }
