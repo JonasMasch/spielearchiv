@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:52:18.078Z",
+  "updatedAt": "2026-12-03T14:52:27.255Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -155,7 +155,8 @@
         "47723e02-2705-4789-83da-8d99c53847cf"
       ],
       "createdAt": 1788868498852,
-      "updatedAt": 1788868588654
+      "updatedAt": 1788868588654,
+      "tb": 8
     },
     {
       "id": "083b4c71-3176-4ec1-af63-a09ab07d8958",
@@ -437,7 +438,8 @@
         "25e5b0e2-1e5d-4cb1-866b-9cf262f2e430"
       ],
       "createdAt": 1788873703851,
-      "updatedAt": 1789028941322
+      "updatedAt": 1789028941322,
+      "tb": 4
     },
     {
       "id": "20ad56c5-5479-4919-b700-1f5646124ef2",
@@ -1449,7 +1451,8 @@
         "8a52f439-b341-4d5b-b66b-696d749f0652"
       ],
       "createdAt": 1788883871095,
-      "updatedAt": 1789029273388
+      "updatedAt": 1789029273388,
+      "tb": 5
     },
     {
       "id": "510e24ac-dc7d-4642-9daa-76976227f4e7",
@@ -2090,7 +2093,8 @@
         "85f37a10-0948-40eb-a48f-fc37e9df6982"
       ],
       "createdAt": 1794555304424,
-      "updatedAt": 1794555360359
+      "updatedAt": 1794555360359,
+      "tb": 7
     },
     {
       "id": "e56505d8-0ba7-4844-81fe-fc86f3df959e",
@@ -2718,7 +2722,8 @@
       "cover": "https://image.tmdb.org/t/p/w780/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg",
       "listIds": [],
       "createdAt": 1794560122467,
-      "updatedAt": 1794562770092
+      "updatedAt": 1794562770092,
+      "tb": 6
     },
     {
       "id": "019e30af-c3b8-4c28-aa6b-f7622da7a9c2",
@@ -2831,7 +2836,8 @@
       "cover": "https://image.tmdb.org/t/p/w780/lhg7eA6CTOCL10QNVdKiyxkgPsL.jpg",
       "listIds": [],
       "createdAt": 1794563647087,
-      "updatedAt": 1794563670560
+      "updatedAt": 1794563670560,
+      "tb": 9
     },
     {
       "id": "5a638cdd-53e5-48e2-9cc5-032c19b55df8",
@@ -3850,7 +3856,7 @@
         "Komödie",
         "Science Fiction"
       ],
-      "score": 92,
+      "score": 93,
       "hours": 2.2,
       "completion": "",
       "startedOn": "",
@@ -3868,9 +3874,9 @@
         "340aae73-93ea-4740-858d-744a1ed1e46e",
         "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
       ],
-      "tb": 2,
+      "tb": 1,
       "createdAt": 1796305746636,
-      "updatedAt": 1796309513154
+      "updatedAt": 1796309541841
     },
     {
       "id": "6c7bcfc9-22c3-4cda-b41a-667245ed665e",
@@ -4099,7 +4105,7 @@
         "340aae73-93ea-4740-858d-744a1ed1e46e",
         "e2159993-4ef1-4acc-864e-e119872e0381"
       ],
-      "tb": 1,
+      "tb": 2,
       "createdAt": 1796306001420,
       "updatedAt": 1796309534575
     },
