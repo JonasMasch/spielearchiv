@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:53:39.195Z",
+  "updatedAt": "2026-12-03T13:54:04.671Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4086,6 +4086,39 @@
       "tb": "",
       "createdAt": 1796306001420,
       "updatedAt": 1796306015692
+    },
+    {
+      "id": "1834482a-482e-46b8-8d2d-098f5d6b995b",
+      "media": "movie",
+      "title": "Spider-Man: No Way Home",
+      "release": "2021-12-15",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 90,
+      "hours": 2.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 159,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "e2159993-4ef1-4acc-864e-e119872e0381"
+      ],
+      "tb": "",
+      "createdAt": 1796306024108,
+      "updatedAt": 1796306041168
     }
   ]
 }
