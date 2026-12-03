@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:55:19.487Z",
+  "updatedAt": "2026-12-03T13:55:42.775Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4191,6 +4191,39 @@
       "tb": "",
       "createdAt": 1796306106339,
       "updatedAt": 1796306115984
+    },
+    {
+      "id": "f48b266e-8657-43a5-a0dd-7da18d919c6e",
+      "media": "movie",
+      "title": "The Marvels",
+      "release": "2023-11-08",
+      "platform": "Disney Plus",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 60,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 105,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "661c623c-816f-48c5-b66b-7d2c328065b3"
+      ],
+      "tb": "",
+      "createdAt": 1796306123969,
+      "updatedAt": 1796306139272
     }
   ]
 }
