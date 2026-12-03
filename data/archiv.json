@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:51:37.339Z",
+  "updatedAt": "2026-12-03T14:51:56.655Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -3850,7 +3850,7 @@
         "Komödie",
         "Science Fiction"
       ],
-      "score": 90,
+      "score": 92,
       "hours": 2.2,
       "completion": "",
       "startedOn": "",
@@ -3870,7 +3870,7 @@
       ],
       "tb": 2,
       "createdAt": 1796305746636,
-      "updatedAt": 1796305757183
+      "updatedAt": 1796309513154
     },
     {
       "id": "6c7bcfc9-22c3-4cda-b41a-667245ed665e",
