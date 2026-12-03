@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:47:02.761Z",
+  "updatedAt": "2026-12-03T13:47:31.561Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3650,6 +3650,39 @@
       "tb": "",
       "createdAt": 1796305604770,
       "updatedAt": 1796305619258
+    },
+    {
+      "id": "c0c20277-7442-4c84-a9b2-11532c5abc5c",
+      "media": "movie",
+      "title": "Spider-Man: Homecoming",
+      "release": "2017-07-05",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 80,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 133,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305631117,
+      "updatedAt": 1796305648058
     }
   ]
 }
