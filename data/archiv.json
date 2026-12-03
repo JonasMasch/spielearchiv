@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:46:00.014Z",
+  "updatedAt": "2026-12-03T13:46:27.598Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3584,6 +3584,39 @@
       "tb": "",
       "createdAt": 1796305532883,
       "updatedAt": 1796305556501
+    },
+    {
+      "id": "4e951847-327c-4979-87f2-ae289550f57e",
+      "media": "movie",
+      "title": "Spider-Man: Far From Home",
+      "release": "2019-06-28",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 130,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305568303,
+      "updatedAt": 1796305584096
     }
   ]
 }
