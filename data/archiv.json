@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:46:27.598Z",
+  "updatedAt": "2026-12-03T13:47:02.761Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3617,6 +3617,39 @@
       "tb": "",
       "createdAt": 1796305568303,
       "updatedAt": 1796305584096
+    },
+    {
+      "id": "07c6ac29-c3c6-4d68-a169-31530abc9c28",
+      "media": "movie",
+      "title": "Guardians of the Galaxy Vol. 2",
+      "release": "2017-04-25",
+      "platform": "Disney Plus",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 70,
+      "hours": 2.3,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 137,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305604770,
+      "updatedAt": 1796305619258
     }
   ]
 }
