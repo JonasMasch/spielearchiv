@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:55:00.946Z",
+  "updatedAt": "2026-12-03T13:55:19.487Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4158,6 +4158,39 @@
       "tb": "",
       "createdAt": 1796306064300,
       "updatedAt": 1796306097443
+    },
+    {
+      "id": "e56fbbdf-1df8-4e87-8a73-77cb36bfa66e",
+      "media": "movie",
+      "title": "Captain America: Brave New World",
+      "release": "2025-02-12",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "score": 60,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 118,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "661c623c-816f-48c5-b66b-7d2c328065b3"
+      ],
+      "tb": "",
+      "createdAt": 1796306106339,
+      "updatedAt": 1796306115984
     }
   ]
 }
