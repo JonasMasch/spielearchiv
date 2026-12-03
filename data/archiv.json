@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:47:31.561Z",
+  "updatedAt": "2026-12-03T13:47:50.565Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3683,6 +3683,39 @@
       "tb": "",
       "createdAt": 1796305631117,
       "updatedAt": 1796305648058
+    },
+    {
+      "id": "9cb5faf4-933b-44fc-ae70-1505a907e464",
+      "media": "movie",
+      "title": "Doctor Strange",
+      "release": "2016-10-25",
+      "platform": "Disney Plus",
+      "genres": [
+        "Fantasy",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 80,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 115,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
+      ],
+      "tb": "",
+      "createdAt": 1796305657053,
+      "updatedAt": 1796305667063
     }
   ]
 }
