@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:52:50.911Z",
+  "updatedAt": "2026-12-03T13:53:15.320Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4020,6 +4020,39 @@
       "tb": "",
       "createdAt": 1796305945893,
       "updatedAt": 1796305967409
+    },
+    {
+      "id": "874d3901-21a7-49ca-9d5f-866370035ddb",
+      "media": "movie",
+      "title": "Black Panther: Wakanda Forever",
+      "release": "2022-11-09",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 90,
+      "hours": 2.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 155,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/83H0C66AcvkwpG2738VCTHMY9uv.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "e2159993-4ef1-4acc-864e-e119872e0381"
+      ],
+      "tb": "",
+      "createdAt": 1796305976920,
+      "updatedAt": 1796305991818
     }
   ]
 }
