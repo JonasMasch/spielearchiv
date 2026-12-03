@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:54:04.671Z",
+  "updatedAt": "2026-12-03T13:54:44.794Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -98,6 +98,12 @@
       "name": "Marvel Phase 4",
       "media": "movie",
       "createdAt": 1796305893406
+    },
+    {
+      "id": "661c623c-816f-48c5-b66b-7d2c328065b3",
+      "name": "Marvel Phase 5",
+      "media": "movie",
+      "createdAt": 1796306081291
     }
   ],
   "games": [
