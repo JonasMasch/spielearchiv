@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:51:38.620Z",
+  "updatedAt": "2026-12-03T13:51:59.439Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3921,6 +3921,39 @@
       "tb": "",
       "createdAt": 1796305838906,
       "updatedAt": 1796305895119
+    },
+    {
+      "id": "3c76474d-6213-499d-8018-04d36498e9e4",
+      "media": "movie",
+      "title": "Thor: Love and Thunder",
+      "release": "2022-07-06",
+      "platform": "Disney Plus",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Komödie"
+      ],
+      "score": 60,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 119,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "e2159993-4ef1-4acc-864e-e119872e0381"
+      ],
+      "tb": "",
+      "createdAt": 1796305904196,
+      "updatedAt": 1796305915938
     }
   ]
 }
