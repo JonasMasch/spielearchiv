@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:50:00.448Z",
+  "updatedAt": "2026-12-03T14:50:04.190Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -3503,7 +3503,7 @@
         "340aae73-93ea-4740-858d-744a1ed1e46e",
         "3ba740e4-14ca-4b74-8686-1299efb1efd2"
       ],
-      "tb": 2,
+      "tb": 1,
       "createdAt": 1796138013972,
       "updatedAt": 1796138028286
     },
@@ -3569,7 +3569,7 @@
         "340aae73-93ea-4740-858d-744a1ed1e46e",
         "f98cf182-b07d-4f6f-bd15-20b7f8216a08"
       ],
-      "tb": 1,
+      "tb": 2,
       "createdAt": 1796305477365,
       "updatedAt": 1796305507540
     },
