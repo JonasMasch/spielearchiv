@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:55:42.775Z",
+  "updatedAt": "2026-12-03T13:56:03.437Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4224,6 +4224,39 @@
       "tb": "",
       "createdAt": 1796306123969,
       "updatedAt": 1796306139272
+    },
+    {
+      "id": "1a68d484-4dc3-4675-b557-cbae3f66190f",
+      "media": "movie",
+      "title": "Deadpool & Wolverine",
+      "release": "2024-07-24",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Komödie",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 127,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+      "listIds": [
+        "11a771c3-9c69-4ad0-831f-6f9313dc2823",
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "661c623c-816f-48c5-b66b-7d2c328065b3"
+      ],
+      "tb": "",
+      "createdAt": 1796306149396,
+      "updatedAt": 1796306159934
     }
   ]
 }
