@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:47:05.379Z",
+  "updatedAt": "2026-12-04T09:47:39.787Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -4411,6 +4411,39 @@
       "tb": "",
       "createdAt": 1796377585882,
       "updatedAt": 1796377621878
+    },
+    {
+      "id": "d7a14feb-8c6f-46cc-b6a0-2f2df45ee2af",
+      "media": "movie",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "release": "2023-05-31",
+      "platform": "Amazon Video",
+      "genres": [
+        "Animation",
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 100,
+      "hours": 2.4,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 141,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796377632275,
+      "updatedAt": 1796377656284
     }
   ]
 }
