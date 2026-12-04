@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:44:40.690Z",
+  "updatedAt": "2026-12-04T09:47:05.379Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -104,6 +104,12 @@
       "name": "Marvel Phase 5",
       "media": "movie",
       "createdAt": 1796306081291
+    },
+    {
+      "id": "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803",
+      "name": "Spider-Man",
+      "media": "movie",
+      "createdAt": 1796377620123
     }
   ],
   "games": [
@@ -4372,6 +4378,39 @@
       "tb": 10,
       "createdAt": 1796308772113,
       "updatedAt": 1796308814835
+    },
+    {
+      "id": "69fc09d6-1dbb-43ca-bbc3-73b518beee2e",
+      "media": "movie",
+      "title": "Spider-Man: A New Universe",
+      "release": "2018-12-06",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 99,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 116,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796377585882,
+      "updatedAt": 1796377621878
     }
   ]
 }
