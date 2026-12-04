@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T09:43:17.155Z",
+  "updatedAt": "2026-12-04T09:43:28.194Z",
   "scales": {
     "game": "points",
     "movie": "points",
@@ -4186,7 +4186,7 @@
         "Thriller",
         "Science Fiction"
       ],
-      "score": 60,
+      "score": 57,
       "hours": 2,
       "completion": "",
       "startedOn": "",
@@ -4206,7 +4206,7 @@
       ],
       "tb": 5,
       "createdAt": 1796306106339,
-      "updatedAt": 1796306115984
+      "updatedAt": 1796377404689
     },
     {
       "id": "f48b266e-8657-43a5-a0dd-7da18d919c6e",
