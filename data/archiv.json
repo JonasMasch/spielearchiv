@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:26:35.105Z",
+  "updatedAt": "2026-12-10T13:26:54.573Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6315,6 +6315,39 @@
       "tb": "",
       "createdAt": 1796909182836,
       "updatedAt": 1796909191603
+    },
+    {
+      "id": "f1200411-2874-4ab7-83a6-4f0196f0e04f",
+      "media": "movie",
+      "title": "Rot",
+      "release": "2022-03-10",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Komödie",
+        "Fantasy"
+      ],
+      "score": 50,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 100,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909203802,
+      "updatedAt": 1796909211071
     }
   ]
 }
