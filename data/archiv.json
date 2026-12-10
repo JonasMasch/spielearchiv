@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:06:16.729Z",
+  "updatedAt": "2026-12-10T13:06:39.836Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5432,6 +5432,37 @@
       "tb": "",
       "createdAt": 1796907962523,
       "updatedAt": 1796907973226
+    },
+    {
+      "id": "27600c51-94d2-450e-8dd8-b477299cc20e",
+      "media": "movie",
+      "title": "Spider-Man 3",
+      "release": "2007-05-01",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 50,
+      "hours": 2.3,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 139,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/FfAU0PUs8AJkMU2VbkVNFtRXR4.jpg",
+      "listIds": [
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796907981298,
+      "updatedAt": 1796907996334
     }
   ]
 }
