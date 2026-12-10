@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:40:13.741Z",
+  "updatedAt": "2026-12-10T12:51:13.404Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4812,6 +4812,38 @@
       "tb": "",
       "createdAt": 1796906399205,
       "updatedAt": 1796906410239
+    },
+    {
+      "id": "15a1c81c-3cdb-4e03-9421-a1ba3b16b153",
+      "media": "movie",
+      "title": "X-Men: Erste Entscheidung",
+      "release": "2011-06-01",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 132,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907051288,
+      "updatedAt": 1796907069901
     }
   ]
 }
