@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:55:13.249Z",
+  "updatedAt": "2026-12-10T12:56:17.877Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5068,6 +5068,38 @@
       "tb": "",
       "createdAt": 1796907300270,
       "updatedAt": 1796907309746
+    },
+    {
+      "id": "d1d5a82e-5e08-456d-8528-13b5f64ba90d",
+      "media": "movie",
+      "title": "X-Men Origins: Wolverine",
+      "release": "2009-04-28",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 60,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 107,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/p4GzAzjlL7lXIVGvayg7zvzGTSi.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907361671,
+      "updatedAt": 1796907374375
     }
   ]
 }
