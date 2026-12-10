@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:02:33.874Z",
+  "updatedAt": "2026-12-10T13:02:44.883Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5272,6 +5272,39 @@
       "tb": "",
       "createdAt": 1796907737808,
       "updatedAt": 1796907750372
+    },
+    {
+      "id": "c4ef3f4e-1a4e-4b5a-8f75-2ae0a24a614c",
+      "media": "movie",
+      "title": "Kung Fu Panda 4",
+      "release": "2024-03-02",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 50,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 94,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3e7ca354-72b1-4cc1-9d07-937b2044e9e2"
+      ],
+      "tb": "",
+      "createdAt": 1796907752116,
+      "updatedAt": 1796907761382
     }
   ]
 }
