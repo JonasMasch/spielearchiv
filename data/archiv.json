@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:05:13.144Z",
+  "updatedAt": "2026-12-10T13:05:25.741Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5340,6 +5340,37 @@
       "tb": "",
       "createdAt": 1796907890503,
       "updatedAt": 1796907909642
+    },
+    {
+      "id": "f568743e-fc4e-44f6-8181-9fd5d52e5f34",
+      "media": "movie",
+      "title": "The Amazing Spider-Man 2: Rise of Electro",
+      "release": "2014-04-16",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 50,
+      "hours": 2.4,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 142,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
+      "listIds": [
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796907912325,
+      "updatedAt": 1796907922239
     }
   ]
 }
