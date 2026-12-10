@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:20:17.182Z",
+  "updatedAt": "2026-12-10T13:20:33.744Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5823,6 +5823,39 @@
       "tb": "",
       "createdAt": 1796908803411,
       "updatedAt": 1796908813679
+    },
+    {
+      "id": "79da0a31-e1c5-43fe-ad4d-722a5fb4936c",
+      "media": "movie",
+      "title": "Coco - Lebendiger als das Leben!",
+      "release": "2017-10-27",
+      "platform": "Disney Plus",
+      "genres": [
+        "Familie",
+        "Animation",
+        "Musik",
+        "Abenteuer"
+      ],
+      "score": 80,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 109,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796908820130,
+      "updatedAt": 1796908830242
     }
   ]
 }
