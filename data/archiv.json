@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:18:45.057Z",
+  "updatedAt": "2026-12-10T13:19:22.117Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5692,6 +5692,39 @@
       "tb": "",
       "createdAt": 1796908715004,
       "updatedAt": 1796908721555
+    },
+    {
+      "id": "daff48e6-0b4e-4a1d-ada4-ccea8d2c618c",
+      "media": "movie",
+      "title": "A Toy Story 4",
+      "release": "2019-06-19",
+      "platform": "",
+      "genres": [
+        "Familie",
+        "Komödie",
+        "Animation",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 100,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908728123,
+      "updatedAt": 1796908758614
     }
   ]
 }
