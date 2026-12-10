@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:35:09.677Z",
+  "updatedAt": "2026-12-10T12:38:51.067Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -122,6 +122,12 @@
       "name": "Disney Animation",
       "media": "movie",
       "createdAt": 1796906081851
+    },
+    {
+      "id": "75062cf7-89b9-4d5d-a0ae-b65a6d98767c",
+      "name": "X-MEN & Fantastic 4",
+      "media": "movie",
+      "createdAt": 1796906325208
     }
   ],
   "games": [
@@ -4678,6 +4684,38 @@
       "tb": "",
       "createdAt": 1796906095955,
       "updatedAt": 1796906106174
+    },
+    {
+      "id": "d313d5ea-798b-4a5a-b76a-1b1c249efdfb",
+      "media": "movie",
+      "title": "Logan - The Wolverine",
+      "release": "2017-02-28",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Drama",
+        "Science Fiction"
+      ],
+      "score": 80,
+      "hours": 2.3,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 138,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796906174732,
+      "updatedAt": 1796906327564
     }
   ]
 }
