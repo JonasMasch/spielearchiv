@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:15:29.538Z",
+  "updatedAt": "2026-12-10T13:17:36.328Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5529,6 +5529,39 @@
       "tb": "",
       "createdAt": 1796908469086,
       "updatedAt": 1796908525730
+    },
+    {
+      "id": "e27be5a1-501c-45de-8cd7-7a1037a07a42",
+      "media": "movie",
+      "title": "Cars 2",
+      "release": "2011-06-11",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Abenteuer",
+        "Komödie"
+      ],
+      "score": 70,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 106,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/robYRZk9LxJTwD7GlZCginji5k.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796908643619,
+      "updatedAt": 1796908652825
     }
   ]
 }
