@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:14:26.142Z",
+  "updatedAt": "2026-12-10T13:15:29.538Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5496,6 +5496,39 @@
       "tb": "",
       "createdAt": 1796908440633,
       "updatedAt": 1796908462639
+    },
+    {
+      "id": "b5aaeab0-cb92-432d-bd4a-c599b2b46ac5",
+      "media": "movie",
+      "title": "Cars",
+      "release": "2006-06-08",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Abenteuer",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 100,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 117,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908469086,
+      "updatedAt": 1796908525730
     }
   ]
 }
