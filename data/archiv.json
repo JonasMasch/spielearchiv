@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:18:36.758Z",
+  "updatedAt": "2026-12-10T13:18:45.057Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5660,6 +5660,38 @@
       "tb": "",
       "createdAt": 1796908694844,
       "updatedAt": 1796908713256
+    },
+    {
+      "id": "6fc23d76-8a50-4a46-9f2a-42415f4555b7",
+      "media": "movie",
+      "title": "Toy Story 3",
+      "release": "2010-06-16",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Komödie"
+      ],
+      "score": 90,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 103,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908715004,
+      "updatedAt": 1796908721555
     }
   ]
 }
