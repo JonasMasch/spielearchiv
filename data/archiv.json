@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:22:24.130Z",
+  "updatedAt": "2026-12-10T12:22:34.020Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4450,6 +4450,38 @@
       "tb": "",
       "createdAt": 1796377632275,
       "updatedAt": 1796377656284
+    },
+    {
+      "id": "e8ea0b4a-ae4a-4b97-b3fb-cefe1f753949",
+      "media": "movie",
+      "title": "Flow",
+      "release": "2024-08-29",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Familie",
+        "Fantasy"
+      ],
+      "score": 90,
+      "hours": 1.4,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 84,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "listIds": [
+        "09d33edc-8511-455a-b0a6-cf9ac7058fc9"
+      ],
+      "tb": "",
+      "createdAt": 1796905311028,
+      "updatedAt": 1796905350517
     }
   ]
 }
