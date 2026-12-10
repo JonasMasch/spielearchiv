@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:55:00.912Z",
+  "updatedAt": "2026-12-10T12:55:13.249Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5036,6 +5036,38 @@
       "tb": "",
       "createdAt": 1796907283382,
       "updatedAt": 1796907297409
+    },
+    {
+      "id": "e652c64f-16c2-4e13-b0c9-38db5835cb71",
+      "media": "movie",
+      "title": "Fantastic Four - Rise of the Silver Surfer",
+      "release": "2007-06-13",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 50,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 92,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/o2wYH40zW0JIYiYUTu6L4gsNy7E.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907300270,
+      "updatedAt": 1796907309746
     }
   ]
 }
