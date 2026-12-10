@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:02:18.750Z",
+  "updatedAt": "2026-12-10T13:02:33.874Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5239,6 +5239,39 @@
       "tb": "",
       "createdAt": 1796907724569,
       "updatedAt": 1796907735249
+    },
+    {
+      "id": "665396e6-0cd3-4baa-8950-bdd935c73d89",
+      "media": "movie",
+      "title": "Kung Fu Panda 3",
+      "release": "2016-01-23",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Action",
+        "Abenteuer",
+        "Komödie"
+      ],
+      "score": 70,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 95,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/s3FiHTdpQVpqIqdBxLLiy40wGut.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "3e7ca354-72b1-4cc1-9d07-937b2044e9e2"
+      ],
+      "tb": "",
+      "createdAt": 1796907737808,
+      "updatedAt": 1796907750372
     }
   ]
 }
