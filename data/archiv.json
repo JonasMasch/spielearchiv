@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:23:00.325Z",
+  "updatedAt": "2026-12-10T13:23:15.774Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5922,6 +5922,39 @@
       "tb": "",
       "createdAt": 1796908962944,
       "updatedAt": 1796908976823
+    },
+    {
+      "id": "c277cd6b-87bb-4262-87da-4f2e7091bbb9",
+      "media": "movie",
+      "title": "Alles steht Kopf 2",
+      "release": "2024-06-11",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Abenteuer",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 80,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 97,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796908978212,
+      "updatedAt": 1796908992272
     }
   ]
 }
