@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:20:00.026Z",
+  "updatedAt": "2026-12-10T13:20:17.182Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5790,6 +5790,39 @@
       "tb": "",
       "createdAt": 1796908787554,
       "updatedAt": 1796908796523
+    },
+    {
+      "id": "e2258597-bf5c-43d9-802c-17757ff10e9f",
+      "media": "movie",
+      "title": "Luca",
+      "release": "2021-06-17",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Fantasy",
+        "Drama"
+      ],
+      "score": 80,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 95,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908803411,
+      "updatedAt": 1796908813679
     }
   ]
 }
