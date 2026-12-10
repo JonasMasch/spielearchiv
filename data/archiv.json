@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:54:45.054Z",
+  "updatedAt": "2026-12-10T12:55:00.912Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5004,6 +5004,38 @@
       "tb": "",
       "createdAt": 1796907270013,
       "updatedAt": 1796907281552
+    },
+    {
+      "id": "df93aaba-f1a8-4ce7-9c5d-bc95346a52a6",
+      "media": "movie",
+      "title": "Fantastic Four",
+      "release": "2015-08-05",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 50,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 101,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/or5kDR8Ve3TtuPSdEf1X5NdQHyz.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907283382,
+      "updatedAt": 1796907297409
     }
   ]
 }
