@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:26:54.573Z",
+  "updatedAt": "2026-12-10T13:27:12.070Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6348,6 +6348,39 @@
       "tb": "",
       "createdAt": 1796909203802,
       "updatedAt": 1796909211071
+    },
+    {
+      "id": "4b50e835-ba9a-4047-afa7-2d4b8e716e8a",
+      "media": "movie",
+      "title": "Lightyear",
+      "release": "2022-06-15",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Familie",
+        "Abenteuer"
+      ],
+      "score": 50,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 105,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/hwUxHPkuUleJeoick4uZsrKDXxF.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909220249,
+      "updatedAt": 1796909228566
     }
   ]
 }
