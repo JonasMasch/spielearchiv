@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:59:54.844Z",
+  "updatedAt": "2026-12-10T13:01:37.128Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -128,6 +128,12 @@
       "name": "X-MEN & Fantastic 4",
       "media": "movie",
       "createdAt": 1796906325208
+    },
+    {
+      "id": "3e7ca354-72b1-4cc1-9d07-937b2044e9e2",
+      "name": "Dreamworks",
+      "media": "movie",
+      "createdAt": 1796907691252
     }
   ],
   "games": [
@@ -5135,6 +5141,38 @@
       "tb": 8,
       "createdAt": 1796907389635,
       "updatedAt": 1796907403183
+    },
+    {
+      "id": "a65717e1-b405-44dc-b902-bc4123412bb0",
+      "media": "movie",
+      "title": "Der wilde Roboter",
+      "release": "2024-09-12",
+      "platform": "",
+      "genres": [
+        "Familie",
+        "Animation",
+        "Science Fiction",
+        "Abenteuer"
+      ],
+      "score": 80,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 90,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
+      "listIds": [
+        "3e7ca354-72b1-4cc1-9d07-937b2044e9e2"
+      ],
+      "tb": "",
+      "createdAt": 1796907666714,
+      "updatedAt": 1796907693626
     }
   ]
 }
