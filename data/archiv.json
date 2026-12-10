@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:19:22.117Z",
+  "updatedAt": "2026-12-10T13:19:42.906Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5725,6 +5725,39 @@
       "tb": "",
       "createdAt": 1796908728123,
       "updatedAt": 1796908758614
+    },
+    {
+      "id": "66615e93-90e7-4989-b8e7-4b28a6b5f0fd",
+      "media": "movie",
+      "title": "Elemental",
+      "release": "2023-06-14",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Familie",
+        "Liebesfilm"
+      ],
+      "score": 90,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 101,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/4fLZUr1e65hKPPVw0R3PmKFKxj1.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908772441,
+      "updatedAt": 1796908779404
     }
   ]
 }
