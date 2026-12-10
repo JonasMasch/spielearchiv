@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:18:37.248Z",
+  "updatedAt": "2026-12-10T12:22:24.130Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -110,6 +110,12 @@
       "name": "Spider-Man",
       "media": "movie",
       "createdAt": 1796377620123
+    },
+    {
+      "id": "09d33edc-8511-455a-b0a6-cf9ac7058fc9",
+      "name": "Kino 2025",
+      "media": "movie",
+      "createdAt": 1796905340627
     }
   ],
   "games": [
