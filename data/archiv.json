@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:23:15.774Z",
+  "updatedAt": "2026-12-10T13:23:37.883Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5955,6 +5955,38 @@
       "tb": "",
       "createdAt": 1796908978212,
       "updatedAt": 1796908992272
+    },
+    {
+      "id": "186b0c30-24df-4a54-8dde-f1d852d5d7f9",
+      "media": "movie",
+      "title": "WALL·E - Der Letzte räumt die Erde auf",
+      "release": "2008-06-26",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Science Fiction"
+      ],
+      "score": 90,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 98,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909004483,
+      "updatedAt": 1796909014380
     }
   ]
 }
