@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:20:33.744Z",
+  "updatedAt": "2026-12-10T13:21:15.814Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5836,7 +5836,7 @@
         "Musik",
         "Abenteuer"
       ],
-      "score": 80,
+      "score": 90,
       "hours": 1.8,
       "completion": "",
       "startedOn": "",
@@ -5855,7 +5855,7 @@
       ],
       "tb": "",
       "createdAt": 1796908820130,
-      "updatedAt": 1796908830242
+      "updatedAt": 1796908872312
     }
   ]
 }
