@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:40:01.559Z",
+  "updatedAt": "2026-12-10T12:40:13.741Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4780,6 +4780,38 @@
       "tb": "",
       "createdAt": 1796906382050,
       "updatedAt": 1796906398057
+    },
+    {
+      "id": "010924fc-d301-4d3e-aa0b-30bc9a03e3e2",
+      "media": "movie",
+      "title": "Deadpool 2",
+      "release": "2018-05-15",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Komödie",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 119,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/3P52oz9HPQWxcwHOwxtyrVV1LKi.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796906399205,
+      "updatedAt": 1796906410239
     }
   ]
 }
