@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:24:24.478Z",
+  "updatedAt": "2026-12-10T13:24:42.914Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6086,6 +6086,39 @@
       "tb": "",
       "createdAt": 1796909051765,
       "updatedAt": 1796909060976
+    },
+    {
+      "id": "a71cf72f-33fc-4712-be6f-523943a35d82",
+      "media": "movie",
+      "title": "Die Monster AG",
+      "release": "2001-11-01",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Familie",
+        "Fantasy"
+      ],
+      "score": 80,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 92,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909071417,
+      "updatedAt": 1796909079411
     }
   ]
 }
