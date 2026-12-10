@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:34:47.474Z",
+  "updatedAt": "2026-12-10T12:35:09.677Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4646,6 +4646,38 @@
       "tb": "",
       "createdAt": 1796906058553,
       "updatedAt": 1796906083971
+    },
+    {
+      "id": "c5de937b-df85-4fb4-9f0d-056b36f54eef",
+      "media": "movie",
+      "title": "Ein Minecraft Film",
+      "release": "2025-03-31",
+      "platform": "",
+      "genres": [
+        "Familie",
+        "Fantasy",
+        "Komödie",
+        "Abenteuer"
+      ],
+      "score": 60,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 101,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg",
+      "listIds": [
+        "09d33edc-8511-455a-b0a6-cf9ac7058fc9"
+      ],
+      "tb": "",
+      "createdAt": 1796906095955,
+      "updatedAt": 1796906106174
     }
   ]
 }
