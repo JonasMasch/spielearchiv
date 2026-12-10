@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:33:02.265Z",
+  "updatedAt": "2026-12-10T12:34:11.834Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4576,6 +4576,37 @@
       "tb": "",
       "createdAt": 1796905946878,
       "updatedAt": 1796905978760
+    },
+    {
+      "id": "8a55e47c-c7f8-4f13-b349-a17e7e337e0e",
+      "media": "movie",
+      "title": "Superman",
+      "release": "2025-07-09",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Abenteuer",
+        "Action"
+      ],
+      "score": 80,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 130,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/yRBc6WY3r1Fz5Cjd6DhSvzqunED.jpg",
+      "listIds": [
+        "09d33edc-8511-455a-b0a6-cf9ac7058fc9"
+      ],
+      "tb": "",
+      "createdAt": 1796906038625,
+      "updatedAt": 1796906048330
     }
   ]
 }
