@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:24:08.377Z",
+  "updatedAt": "2026-12-10T13:24:24.478Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6053,6 +6053,39 @@
       "tb": "",
       "createdAt": 1796909037607,
       "updatedAt": 1796909044874
+    },
+    {
+      "id": "d793a6f7-a16d-4afe-8179-ce0761bb34d7",
+      "media": "movie",
+      "title": "Oben",
+      "release": "2009-05-28",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Familie",
+        "Abenteuer"
+      ],
+      "score": 80,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 96,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909051765,
+      "updatedAt": 1796909060976
     }
   ]
 }
