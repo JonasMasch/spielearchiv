@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:17:47.786Z",
+  "updatedAt": "2026-12-10T13:18:14.634Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5595,6 +5595,39 @@
       "tb": "",
       "createdAt": 1796908655005,
       "updatedAt": 1796908664284
+    },
+    {
+      "id": "6a219540-18aa-426a-92c2-438920c86a6d",
+      "media": "movie",
+      "title": "Toy Story",
+      "release": "1995-11-22",
+      "platform": "",
+      "genres": [
+        "Familie",
+        "Komödie",
+        "Animation",
+        "Abenteuer"
+      ],
+      "score": 80,
+      "hours": 1.4,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 81,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908675861,
+      "updatedAt": 1796908691132
     }
   ]
 }
