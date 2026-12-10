@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:52:57.309Z",
+  "updatedAt": "2026-12-10T12:53:10.426Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4908,6 +4908,38 @@
       "tb": "",
       "createdAt": 1796907157846,
       "updatedAt": 1796907173806
+    },
+    {
+      "id": "ecf250bb-187f-41ff-abd6-a8727c3a1237",
+      "media": "movie",
+      "title": "X-Men: Dark Phoenix",
+      "release": "2019-06-05",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Abenteuer"
+      ],
+      "score": 60,
+      "hours": 1.9,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 114,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/j9ZV0UOagjQ4seR8Hd5N6JfwdTP.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907175272,
+      "updatedAt": 1796907186923
     }
   ]
 }
