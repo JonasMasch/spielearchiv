@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:21:52.258Z",
+  "updatedAt": "2026-12-10T13:22:38.873Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5856,6 +5856,39 @@
       "tb": 13,
       "createdAt": 1796908820130,
       "updatedAt": 1796908872312
+    },
+    {
+      "id": "898b8740-5900-4a9d-b636-688aecd0ed38",
+      "media": "movie",
+      "title": "Soul",
+      "release": "2020-12-25",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Familie",
+        "Musik"
+      ],
+      "score": 90,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 100,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796908928797,
+      "updatedAt": 1796908955369
     }
   ]
 }
