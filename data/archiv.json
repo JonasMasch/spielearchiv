@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:25:17.241Z",
+  "updatedAt": "2026-12-10T13:25:39.907Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6185,6 +6185,39 @@
       "tb": "",
       "createdAt": 1796909101570,
       "updatedAt": 1796909113739
+    },
+    {
+      "id": "e71b5d38-091b-4e55-ad6c-6abe1d5d5fbc",
+      "media": "movie",
+      "title": "Onward: Keine halben Sachen",
+      "release": "2020-02-29",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 70,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 102,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/bcT8CaBIj086WVD7K529h78eujb.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909125995,
+      "updatedAt": 1796909136405
     }
   ]
 }
