@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:06:39.836Z",
+  "updatedAt": "2026-12-10T13:14:26.142Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5463,6 +5463,39 @@
       "tb": "",
       "createdAt": 1796907981298,
       "updatedAt": 1796907996334
+    },
+    {
+      "id": "5f29015a-96bd-4b12-9fec-710edec92c77",
+      "media": "movie",
+      "title": "Ratatouille",
+      "release": "2007-06-28",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Familie",
+        "Fantasy"
+      ],
+      "score": 100,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 110,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908440633,
+      "updatedAt": 1796908462639
     }
   ]
 }
