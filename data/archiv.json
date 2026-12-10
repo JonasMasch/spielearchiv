@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:17:36.328Z",
+  "updatedAt": "2026-12-10T13:17:47.786Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5562,6 +5562,39 @@
       "tb": "",
       "createdAt": 1796908643619,
       "updatedAt": 1796908652825
+    },
+    {
+      "id": "a27edce1-57bd-4fb2-b187-a17ecf3249aa",
+      "media": "movie",
+      "title": "Cars 3 - Evolution",
+      "release": "2017-06-15",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Familie",
+        "Abenteuer"
+      ],
+      "score": 70,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 102,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908655005,
+      "updatedAt": 1796908664284
     }
   ]
 }
