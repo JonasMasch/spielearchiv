@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:01:37.128Z",
+  "updatedAt": "2026-12-10T13:02:01.626Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5173,6 +5173,39 @@
       "tb": "",
       "createdAt": 1796907666714,
       "updatedAt": 1796907693626
+    },
+    {
+      "id": "e68aed28-05db-4aeb-b66c-1f77a5157278",
+      "media": "movie",
+      "title": "Kung Fu Panda",
+      "release": "2008-06-04",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Animation",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 80,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 92,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "listIds": [
+        "3e7ca354-72b1-4cc1-9d07-937b2044e9e2",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796907700184,
+      "updatedAt": 1796907718124
     }
   ]
 }
