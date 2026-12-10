@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:05:25.741Z",
+  "updatedAt": "2026-12-10T13:05:58.114Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5371,6 +5371,36 @@
       "tb": "",
       "createdAt": 1796907912325,
       "updatedAt": 1796907922239
+    },
+    {
+      "id": "1df044f1-a00e-494f-91c5-a1b69d2987fe",
+      "media": "movie",
+      "title": "Spider-Man",
+      "release": "2002-05-01",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 121,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "listIds": [
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796907945300,
+      "updatedAt": 1796907954612
     }
   ]
 }
