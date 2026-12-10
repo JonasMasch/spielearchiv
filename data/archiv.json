@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:26:01.783Z",
+  "updatedAt": "2026-12-10T13:26:19.279Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6250,6 +6250,38 @@
       "tb": "",
       "createdAt": 1796909148482,
       "updatedAt": 1796909158280
+    },
+    {
+      "id": "e02c2f91-f53d-4b09-9b28-b8ebeb54490b",
+      "media": "movie",
+      "title": "Arlo & Spot",
+      "release": "2015-11-14",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Familie"
+      ],
+      "score": 60,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 94,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/cF3H9pyUF6dsvqlYUcH0TyBAMTG.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909164714,
+      "updatedAt": 1796909175777
     }
   ]
 }
