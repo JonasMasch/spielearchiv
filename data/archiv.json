@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:27:12.070Z",
+  "updatedAt": "2026-12-10T13:27:31.021Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6381,6 +6381,39 @@
       "tb": "",
       "createdAt": 1796909220249,
       "updatedAt": 1796909228566
+    },
+    {
+      "id": "53ec074a-7462-4d9c-b25d-465527d918f1",
+      "media": "movie",
+      "title": "Das grosse Krabbeln",
+      "release": "1998-11-25",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 50,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 96,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909236426,
+      "updatedAt": 1796909247518
     }
   ]
 }
