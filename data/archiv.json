@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:05:58.114Z",
+  "updatedAt": "2026-12-10T13:06:16.729Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5401,6 +5401,37 @@
       "tb": "",
       "createdAt": 1796907945300,
       "updatedAt": 1796907954612
+    },
+    {
+      "id": "06ff966b-a3a5-4a5f-bc00-16e51247c927",
+      "media": "movie",
+      "title": "Spider-Man 2",
+      "release": "2004-06-25",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 80,
+      "hours": 2.1,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 127,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+      "listIds": [
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796907962523,
+      "updatedAt": 1796907973226
     }
   ]
 }
