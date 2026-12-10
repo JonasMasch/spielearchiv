@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:31:06.264Z",
+  "updatedAt": "2026-12-10T13:31:19.599Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6441,7 +6441,7 @@
       "completion": "",
       "startedOn": "",
       "finishedOn": "",
-      "status": "backlog",
+      "status": "gespielt",
       "playthroughs": "",
       "priority": "",
       "avgHours": "",
@@ -6450,11 +6450,12 @@
       "episodesSeen": "",
       "cover": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
       "listIds": [
-        "209538e7-f122-467f-a07e-2fb69fabf452"
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
       ],
       "tb": 16,
       "createdAt": 1796909440777,
-      "updatedAt": 1796909443381
+      "updatedAt": 1796909476097
     }
   ]
 }
