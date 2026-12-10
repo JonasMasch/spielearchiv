@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:56:17.877Z",
+  "updatedAt": "2026-12-10T12:56:46.684Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5100,6 +5100,38 @@
       "tb": "",
       "createdAt": 1796907361671,
       "updatedAt": 1796907374375
+    },
+    {
+      "id": "9929da63-0a4c-44da-a9a8-7b170c951a55",
+      "media": "movie",
+      "title": "X-Men 2",
+      "release": "2003-04-27",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2.2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 133,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/s8ftvFvafWWEhApISamHx32bx6h.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907389635,
+      "updatedAt": 1796907403183
     }
   ]
 }
