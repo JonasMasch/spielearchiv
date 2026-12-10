@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:39:30.590Z",
+  "updatedAt": "2026-12-10T12:40:01.559Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4748,6 +4748,38 @@
       "tb": "",
       "createdAt": 1796906344288,
       "updatedAt": 1796906367087
+    },
+    {
+      "id": "0e0f6451-60d9-421c-a9a9-503df52dee77",
+      "media": "movie",
+      "title": "Deadpool",
+      "release": "2016-02-09",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Komödie"
+      ],
+      "score": 70,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 109,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796906382050,
+      "updatedAt": 1796906398057
     }
   ]
 }
