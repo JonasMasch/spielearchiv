@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:24:42.914Z",
+  "updatedAt": "2026-12-10T13:24:56.429Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6119,6 +6119,39 @@
       "tb": "",
       "createdAt": 1796909071417,
       "updatedAt": 1796909079411
+    },
+    {
+      "id": "13ec427c-b9d6-466a-894b-4c56c2a8176d",
+      "media": "movie",
+      "title": "Die Monster Uni",
+      "release": "2013-06-19",
+      "platform": "Disney Plus",
+      "genres": [
+        "Animation",
+        "Familie",
+        "Komödie",
+        "Fantasy"
+      ],
+      "score": 80,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 110,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/mIpCxBWNz6SHCQBe2K2PFr5MB7f.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909083014,
+      "updatedAt": 1796909092927
     }
   ]
 }
