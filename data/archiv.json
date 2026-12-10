@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:53:10.426Z",
+  "updatedAt": "2026-12-10T12:54:11.246Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4940,6 +4940,38 @@
       "tb": "",
       "createdAt": 1796907175272,
       "updatedAt": 1796907186923
+    },
+    {
+      "id": "5cf1f875-7dd2-412f-8e11-930e86615899",
+      "media": "movie",
+      "title": "X-Men: Der letzte Widerstand",
+      "release": "2006-05-24",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Action",
+        "Science Fiction"
+      ],
+      "score": 50,
+      "hours": 1.7,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 104,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907207146,
+      "updatedAt": 1796907247741
     }
   ]
 }
