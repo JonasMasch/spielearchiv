@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:25:39.907Z",
+  "updatedAt": "2026-12-10T13:26:01.783Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6218,6 +6218,38 @@
       "tb": "",
       "createdAt": 1796909125995,
       "updatedAt": 1796909136405
+    },
+    {
+      "id": "3bf582a5-c82a-4374-91d4-481a93efee04",
+      "media": "movie",
+      "title": "Findet Dorie",
+      "release": "2016-06-16",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Familie"
+      ],
+      "score": 60,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 97,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909148482,
+      "updatedAt": 1796909158280
     }
   ]
 }
