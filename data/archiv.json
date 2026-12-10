@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:24:56.429Z",
+  "updatedAt": "2026-12-10T13:25:17.241Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6152,6 +6152,39 @@
       "tb": "",
       "createdAt": 1796909083014,
       "updatedAt": 1796909092927
+    },
+    {
+      "id": "1e2c5ed9-4332-4e0a-b094-bcc0a205409a",
+      "media": "movie",
+      "title": "Merida - Legende der Highlands",
+      "release": "2012-06-21",
+      "platform": "Disney Plus",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Familie",
+        "Fantasy"
+      ],
+      "score": 70,
+      "hours": 1.6,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 93,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/qx9ts2hBYJrkIQxhryitxnLlm2u.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909101570,
+      "updatedAt": 1796909113739
     }
   ]
 }
