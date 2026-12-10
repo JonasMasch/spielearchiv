@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:04:17.682Z",
+  "updatedAt": "2026-12-10T13:05:13.144Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5309,6 +5309,37 @@
       "tb": "",
       "createdAt": 1796907752116,
       "updatedAt": 1796907761382
+    },
+    {
+      "id": "d8679241-3fd6-49fa-a5c7-3c00e0b1def6",
+      "media": "movie",
+      "title": "The Amazing Spider-Man",
+      "release": "2012-06-23",
+      "platform": "",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Science Fiction"
+      ],
+      "score": 70,
+      "hours": 2.3,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "backlog",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 136,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "listIds": [
+        "3ef25a3f-5bcb-4ceb-8b9e-fc8fe05ed803"
+      ],
+      "tb": "",
+      "createdAt": 1796907890503,
+      "updatedAt": 1796907909642
     }
   ]
 }
