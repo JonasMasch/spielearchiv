@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:51:51.156Z",
+  "updatedAt": "2026-12-10T12:52:57.309Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -4876,6 +4876,38 @@
       "tb": "",
       "createdAt": 1796907088514,
       "updatedAt": 1796907107653
+    },
+    {
+      "id": "9bee9470-4fe3-4735-97f4-a567da71f158",
+      "media": "movie",
+      "title": "X-Men: Apocalypse",
+      "release": "2016-05-18",
+      "platform": "",
+      "genres": [
+        "Science Fiction",
+        "Fantasy",
+        "Action"
+      ],
+      "score": 60,
+      "hours": 2.4,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 144,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "75062cf7-89b9-4d5d-a0ae-b65a6d98767c"
+      ],
+      "tb": "",
+      "createdAt": 1796907157846,
+      "updatedAt": 1796907173806
     }
   ]
 }
