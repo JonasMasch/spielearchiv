@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:18:14.634Z",
+  "updatedAt": "2026-12-10T13:18:36.758Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -5628,6 +5628,38 @@
       "tb": "",
       "createdAt": 1796908675861,
       "updatedAt": 1796908691132
+    },
+    {
+      "id": "062bd9cf-69fb-4e28-bade-62e3b06fa2ee",
+      "media": "movie",
+      "title": "Toy Story 2",
+      "release": "1999-10-30",
+      "platform": "",
+      "genres": [
+        "Animation",
+        "Komödie",
+        "Familie"
+      ],
+      "score": 70,
+      "hours": 1.5,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 92,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
+      "listIds": [
+        "340aae73-93ea-4740-858d-744a1ed1e46e",
+        "209538e7-f122-467f-a07e-2fb69fabf452"
+      ],
+      "tb": "",
+      "createdAt": 1796908694844,
+      "updatedAt": 1796908713256
     }
   ]
 }
