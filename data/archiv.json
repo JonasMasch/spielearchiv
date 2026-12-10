@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T13:23:59.123Z",
+  "updatedAt": "2026-12-10T13:24:08.377Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -6020,6 +6020,39 @@
       "tb": "",
       "createdAt": 1796909024396,
       "updatedAt": 1796909035621
+    },
+    {
+      "id": "ee5460d4-d3b3-4be3-88e7-2ed381fbc0ac",
+      "media": "movie",
+      "title": "Die Unglaublichen 2",
+      "release": "2018-06-14",
+      "platform": "Disney Plus",
+      "genres": [
+        "Action",
+        "Abenteuer",
+        "Animation",
+        "Familie"
+      ],
+      "score": 80,
+      "hours": 2,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 118,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
+      "listIds": [
+        "209538e7-f122-467f-a07e-2fb69fabf452",
+        "340aae73-93ea-4740-858d-744a1ed1e46e"
+      ],
+      "tb": "",
+      "createdAt": 1796909037607,
+      "updatedAt": 1796909044874
     }
   ]
 }
