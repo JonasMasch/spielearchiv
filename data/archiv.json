@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:34:11.834Z",
+  "updatedAt": "2026-12-10T12:34:47.474Z",
   "scales": {
     "game": "points",
     "movie": "stars",
@@ -116,6 +116,12 @@
       "name": "Kino 2025",
       "media": "movie",
       "createdAt": 1796905340627
+    },
+    {
+      "id": "7c6c88bc-46d8-4b50-912d-3012fc4e83cc",
+      "name": "Disney Animation",
+      "media": "movie",
+      "createdAt": 1796906081851
     }
   ],
   "games": [
@@ -4607,6 +4613,39 @@
       "tb": "",
       "createdAt": 1796906038625,
       "updatedAt": 1796906048330
+    },
+    {
+      "id": "320aee59-3d09-440e-93b8-c622238b2970",
+      "media": "movie",
+      "title": "Zoomania 2",
+      "release": "2025-11-26",
+      "platform": "",
+      "genres": [
+        "Abenteuer",
+        "Animation",
+        "Komödie",
+        "Mystery"
+      ],
+      "score": 80,
+      "hours": 1.8,
+      "completion": "",
+      "startedOn": "",
+      "finishedOn": "",
+      "status": "gespielt",
+      "playthroughs": "",
+      "priority": "",
+      "avgHours": "",
+      "runtime": 107,
+      "episodes": "",
+      "episodesSeen": "",
+      "cover": "https://image.tmdb.org/t/p/w780/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+      "listIds": [
+        "09d33edc-8511-455a-b0a6-cf9ac7058fc9",
+        "7c6c88bc-46d8-4b50-912d-3012fc4e83cc"
+      ],
+      "tb": "",
+      "createdAt": 1796906058553,
+      "updatedAt": 1796906083971
     }
   ]
 }
